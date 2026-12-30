@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build & runtime outputs
+dist/
+build/
+.next/
+out/
+*.log
+*.pid
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules
+
+node_modules/
+.next/
+.env
+.env.*

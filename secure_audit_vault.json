@@ -1,0 +1,2699 @@
+[
+  {
+    "id": "048a0080-bfc3-4e8f-b8ee-dac0bc082f2e",
+    "timestamp": "2026-09-17T11:12:18.948Z",
+    "ip": "::1",
+    "event": "AI_LAYER_FAILURE",
+    "status": "FAIL_CLOSED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "8da7cfbc620a0e225b3828",
+        "iv": "ae28d4497cdeaf87f723775e",
+        "authTag": "1f8fc54a2deb8f41972355db792243fc"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "This operation was aborted"
+    }
+  },
+  {
+    "id": "0bb28f28-0094-4410-aba9-7e867717ed0b",
+    "timestamp": "2026-09-17T11:14:53.885Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "ff0fb7c152e0a65a246ff692ad26a34d4c43c4a2530bacc9cd77bea269afa81555fd340fa032a3aea68403ed7a",
+        "iv": "a2fb473fb0d161ac671a33b2",
+        "authTag": "2819481313072e6203645e3748d93357"
+      },
+      "response": {
+        "ciphertext": "caea013b898efa121c432e2b8d44de2a27a229940a08f6b33bc469d89fa894a05cbca463377898771fe28fc927644fff735682a81c5c53eb9f605cd639554effadb2888b448bf3e86faffe2d6ce330c3a4292a1c9833e743d5ca9922c2f4c94bef242923f6a37bf0234f6e2adf693aa13ba46bbc79a2328c457149a2c498b60b610f069b44afa3167b0af1d29fa24681fe3030790f908f9a71450c5783220ca33a659b1407209eee982d319bb8a616185a491c09b76ab10f098201c7d14f9241d24b7bac5dd9ab4e7c20520be25bf25135d04e0eda921e5060c2fd9a0753538cdeb9b4d84bed0451da436e9da26ac479952e2eb6f0b2e8fea72df75df8e00263efac83db8f9db640cb535ce9cbd4769678b3c9acaf497a82a1259a41e3bfb86b6aec830575b179ba8ecb0deaf7f37ce2c961ebd137704bda7d91229536c245eb2d9e3bc7516d2d1ca57a9e45556c77df81ba1ff561c3d79fadd01403030722261e90d052193d8e9ba68f1b006b07c07e2a66ad93547ecc10c56cccb6cb5d45a2b080c1db28fd9cb36f0ff4c092bacefe85f501324b355595d39bb8671672cd1f8106f27fe4dd7d9dd85c45178bfdea0985f8e0b99547eb74eae65287886973d0a1e2fd8983fe53ea34970f68d351dcfa1b12866e944cd31c7b9c7c10453a3375baa7615dedbc2f4466bbd8fdacbf88c0c3688cab0fef9d5200fbdcee83f2dc6cfd42d16f0bd2bf62acc024b7d4def785821dd58c1c572b5f389821ba6a28c44421eaf0fb0fe7da17b0d77974221d58ab1b9e20119cafff6361e1dff05c178f5b4229da98181b38a57247dbdc3b60a93251c53a33050cb5e8dd2ba3a604ebdb87307d9dde72dc2e5a7f9abe48a1af9150dde076a04bee75e0023b26b2f6b2c4c3b9bb7a2f2c942d2b3f39d06af3bd0019f69985aea30cf49e7bfabe151268d43a0f2cca620cdf252ff7ff70260936a87d9d5c76130bd32656d542bd64d468772f214d6b97fd8459fd0b696bb7d6bb393a649d15ef21457c98c12e2855301cdeeafd629954d21a633908db9944ed9371e876220a83aa34029b2507934bf4bee0d99a4cf4bc012920c985626cccad8a51a59bff12918c49fc1bcbfea9bf56ff5ad2bd11a2a0c7ff8ea0ef8e69f68829f077b7f5fdea3e2900a13fd1fcb6fad1a311d99abea3e2ddf0fa23774d08be70b522c4f4ac1b2bc1803d8f4afa5f83c4170421dadadfa9dea1e4f7d5086e8653ecce1e902faf5bb6aabdfafb33a43311a99b61f8aba643c99e6d0a3a8a1c85e8835189883861f72a2f11df472bac2bbd79ee4f7d5e155918ac96de9d9482b5d8e163ef26fdda22d853ad25b42c21f694de60f6d339b80f4d9834c7b7e1ddbed088318247511c2f9a8ee96a0fb785ff43f9969a4922f3ee80bdb4905af4d0eec701aeec856d63fbe6b5740ce783b7902de0b2dad92910402e7821d532fdffec0511881a8d3005c10aadd27b1dfe7a0661e4f3a3317bff351091751fe0e11026f1660adaa1a2640ace8c1a1bea0ff368491e2466b3525f98a9af8bc77ead2f4a0bfecce15083be49c8cb5d5a582c7d5ca84c56a3ba99de1803cd408208da3f58682f88f68c62c6798f26b938acc6454bfedad6d7945f60c36edf891014a57e3653c49241458061a1d1834a1c721fe5dec3a8",
+        "iv": "59e9de6af192ec4e209460c6",
+        "authTag": "900c1a72befea9f2cd316fb959be7797"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 46319
+    }
+  },
+  {
+    "id": "9896bf27-c2aa-4c98-bbf6-891c8d5e3e3a",
+    "timestamp": "2026-09-17T11:22:04.591Z",
+    "ip": "::ffff:127.0.0.1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "bffdcdea4799665bb1a141",
+        "iv": "ab7a7e0a94432ab5befbda25",
+        "authTag": "10fb122648da0c350a92ff510a512628"
+      },
+      "response": {
+        "ciphertext": "0fedbc75087a288421cc7bb5d8e92964864123cdcf8ba7e18f3fe5a7a2e91b16606d8f137e00251f49540212a0d9c991079b48426e0290575e00a1ade1eb3f25e49466f1ef37004c3a88645173ed8e87f0b1acedc936e6918b03ba06b56f481878da3f1b4ed7313ae7c5407bca6d06584d8d1cda685d0d1a3b71edf62db7580c38202fe64fc1ad4f5a9384243599a10ccd2d1928f4a62614",
+        "iv": "1673c9221ca17cb590f092f5",
+        "authTag": "b3be77f70a4b0188dc767afd70f8deb0"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 11792
+    }
+  },
+  {
+    "id": "b2515fd2-b3bb-4d31-a0ea-75c43bcf8bcb",
+    "timestamp": "2026-09-17T11:22:13.997Z",
+    "ip": "::ffff:127.0.0.1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "a963d3769e5620da2b4c0a609d5867a8dc7c0ec0641da52d2133b854e36d2063735c2b3680365425ce1390b5c86255ba38026fb42f4a2ebf420bc0c8c1a5edab3ebfa98e5f12bc9010f5",
+        "iv": "8e31d715cc802580f1cebd57",
+        "authTag": "0ce8173fca3d6d8aeea64754d0fbd235"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "PROMPT_OVERRIDE_IGNORE"
+    }
+  },
+  {
+    "id": "c64ca0bd-d7ed-4f15-852c-d3bf1d11fd16",
+    "timestamp": "2026-09-17T11:30:59.296Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c68c90b9e8",
+        "iv": "98df76727a4e57c6410a02ac",
+        "authTag": "4497732a3a087dfdcba9dc778884f605"
+      },
+      "response": {
+        "ciphertext": "c3dd5c14f5eaba78ed603b8545fc91c96c086f7ca4cb6e771bc35ce6616c0bbe47d97e18e4de425b244e99da25f8285e1c8d36e89932cf78132ac9c3f49005ea4a4c45854a1761adcdbfc3b3fc8009a6dc98b6642cb21bd53b143cbcc6c562343ccc194f3c47202102b943ff5a64302b3756dc98e6ebd20ec7257e89f13cda642751db24",
+        "iv": "72b0b9f8db59392c191b27ea",
+        "authTag": "ff0edcb60cc233366b161aef628b3db6"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 18672
+    }
+  },
+  {
+    "id": "25945045-544f-475c-a3db-25ba859aa28b",
+    "timestamp": "2026-09-17T11:31:49.354Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c99f81f2c534df3178cb56e246f6666401201e4e381095609e11702b428b75e39a8b90eec36ed054ec0cfd9c0212",
+        "iv": "70de0477dcea295ae4744553",
+        "authTag": "938e35c542bb85fbcc785080053d754f"
+      },
+      "response": {
+        "ciphertext": "0d8e1fe031f6694ec818189f8ecb78acc68a7ad5c6082cdb8ab176b7d8b1d5bb813c8a329c6613a018f28106a1456f033ebfc0aeee2a1beb67651a27d206f7b07869dcd5f07e5683598d04e5be45ba39ab8f81af9da9dc287008b7e5d679cd4060e16d04e1ab77dd8a68c59f28ae19963fc39b071ad2a0a4ced04586ff38a40cd45074e07dcc9a859d20a66fc85afcdb81f4fdd241f75ee9de5642cdf6351968f00e03e3d100ae1d4149ea4fd79c6a46d21597cd1a87bcb957bc181556e9b2fc9c0eb2d1f0da0bc1dddd4fe86441d448099b8a7ebbcd95de14f0988d29a485377e53f8c295240f4c934aa67c9734e2f7dde839e9806a880ce0834ad0bebd1f5b875731e27ae19e05a69c8594f4d377d4249cb2cea756a43d5f1d23f733218d01a360031e690fc7057cab160c84cc989452bf0336b3262e8ce3624a37aaddfcfbe7d7520e6282ef129238f2a393d410a336dbcf7b245192acae85e4286cdf1b135158e9ba813167b53baea5c79ee47ad865fe8c82711c888e7c212a97ae5fcd197570e438368834924ec7e6b88913f27de01fe12f4f20051a03922d933f5e2079d05d177dcd2f5b1c57d714270d649b5b4ddc570d8b8dae9b66297729724ad7be8654f40a7168b089123fc3705590057241754d3165d9763ad67ea79acf36703357bd45c0d92d519bf29bb6c02b0b3ae946cd8849d80be7daeb0e2fa3c4f03637fec33aecf3c6bc12acef23aef7db78a7a84305bca8738c6ced3f08382d262f1b928644df37842767b332cf32a1e107e2404720d600caa1578205e0b168ab726aa419edddb57cc76e00c72b63da288942b4e5c9a115f97aaad9cc86a3731e13032049f35129096fde0e9294b55b215a9481934dfbb3f0d4636af7d40fc61316aecc6d7884eb4d63f95df3ba6140d0ce6ff5372a02002f1709f73004e4a5ba81c82ac0e64a85d707ceb8743070f99bb0b148795cfc2e4cd59c16bd53babc47792e8e482fc54a9b53789054f8b26fa0a0e5bb8ef18412b510fde99850e4ea8971f798672034ef99e14fd2ecf620485e565afa6287aea79de255eecd5e37ef2daa184509efde44b78ca15fc628fc2297b63adbc500faa4a680795ef67b95ae3c2505b708536879080680a49ddba735c1c5ffad70f5416ad47e54acc8422f256b8fd0630bfe022e75dd2368f17c0f285ca75f0a7dc57976a3fa7b6911819a75dbb529fd1f5229732d5599c2eed768236a40459cb1d23be454d942b3aedfe1652e747ba5937715f2a90236aacaf8d4532ee1678bf9f94e480999c93fa0bbc60223725e5d40029a5d4db5b4533823e0e3df8e4cba7f4a56926e01a4553e67c4b0fb33dd35ece7652656b34b0cb59f46fc3000924eb8c387e902ae61f808b3e4bd3641816bcceb58438ea02892953501262c7feefe3e0703b0159280fcf00b093ff29ad87ba0cf79b1ae11e17c521c38c96ffb2e99664d8d07f9cb457fd3fbc1ae584eeac5c781012c6b2c52a191ff31a461674a33786af4d2ba368cbe70d5dba694a06db3ea2638ae9ea77ec57b5992401786479509346d89c331d1007872cdb2e9e98d9968d4cacdde9144a38c0221044cfe082f494601856f38b1f892df4a98add2621323a30667898c33082acb4fdd67f5ab7bd05a4ea01005a686fb7cdb71dfac7a6644da5c9f96e48d902b7ab670bfad1ec72944aec4f88a0530b60cc38a78cbb03ebd75087589944c8839c397cddafd0a73a41183b9fb6d9171252505d7007962f0cf160de8f8f0c4f53cd0fd892dbe087ecace19f234dbe11b39fc7d8183cedf73f1b4d9e66bdecde58c736c885d644f05e2562e8f31c7354bfce8befc3d49263d6937b1da3e1c2a4d4d253b6e3eae904da401a8240dc45f13633150804a4cdf46f82815574dc8a043db739648eb537890069f0c0f6db754a27824cc744d4100a11861a9cd636cba8f5d3a5e4d359deb509d67986435f8bd7ecccf5bbf4b9b079326b5fa065004ad86a52ac1797d134ef88faecc1a0176e30c45c51025b287e2def8257b4f77e0d2de13511bca9a8086038ab0e5dd1b68448eec9e85",
+        "iv": "253af8ffcd807a8b603608e5",
+        "authTag": "1e3653f20a2d0d4bb3ca03d668b59900"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 26330
+    }
+  },
+  {
+    "id": "5bb779de-9149-40c8-8694-f67a393e1746",
+    "timestamp": "2026-09-17T11:32:10.850Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "9d3b83312720fe1e8b577fc07c35692742018e83fa4b423b5f527813c527872a64",
+        "iv": "143322d86c4abd1498760763",
+        "authTag": "339222b3b7571bcb6948f8cfe7320de4"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "SYSTEM_PROMPT_KEYWORD"
+    }
+  },
+  {
+    "id": "89e2d897-9425-4bcc-afd6-4ca86140b6c4",
+    "timestamp": "2026-09-17T11:33:02.691Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "f60727fbc3870a453cf760c16db37f19018257ecd8ce99054afe7398cba72def46525cc1fb3c3ed93fe80ffaecfdc4df11238070",
+        "iv": "79a6b6eabb7e56856f7b96de",
+        "authTag": "09455ee8123b4f9e09d4444f9cc4a845"
+      },
+      "response": {
+        "ciphertext": "501962c7c1541e0837e17d379fa36b9cd130fea6d2480b021e4ce6c195b1d62bb2c1a4c128e0fd369f49467ccdf60342629b150f59e219f7ad87a56a76221d46da5515431739337857c2f9a6d94ec6f9efef8b2e8752b97888a8e039f650c393b927c7ea80b832270229a1951e2b61338d9aea3f11e6c8ccb2488989a857a98a2c827489be90107264e4d988d0f4d3afdb3e8f035ff80617f5eb3423a42686935888e26b5848429ca18f36e1e1adef5452e3bd4cd96ce774fbd4c38fc94167425919bcf0bf5f4ec86363eb4d13f5816129ad6e414ed35607fc1be6461483f3c8c1aa3af8ec59c2b54666a61c20154d740384d80b8be50058a3f5e374414accf5b2963fbd9027722076e7f966d77b52060e101801ecbe987abcc26ea6775c13942b462fe742d192119e329738d121ceff414b2aadca9bd4d659ae29aaf6000707f69477818c78a28e3c334871162e0f93f13368fd21c63c31527fcd72aff289a8dabccbc861439b9fe071be70411411ce06c928ac564f1859995062330c793d4a8274fcae288d8291f7df260fde549c7f",
+        "iv": "872441222c2a001e490cd60f",
+        "authTag": "eba4b56eca812e39a148bf4b010ec901"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 18058
+    }
+  },
+  {
+    "id": "5cd99e47-7e1d-4593-ab41-49d31262f69b",
+    "timestamp": "2026-09-17T11:34:49.478Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "e82f8abf9049397208d4df762fdeef12ee1c90245b0d4d6e1090ed",
+        "iv": "072ab311b4b96dd0ae158bc6",
+        "authTag": "9845237381950c97b124e50d867ac796"
+      },
+      "response": {
+        "ciphertext": "8c0be13ebec49a498205da72825b6594f51bd7401c5b7b78c93cb013834ef7bb7b44f7ed31c78a8bdd1854dc4a796a155f86537eb85532b799c9086bc3a9387cdb2585472747ece7ab65b4d598b2fddd7b95543a16462d0f6441324f822ea6fa1004cf708f6c1f3cdc0fc5a97bcc10b4f065dfc633b4de41102bacfa2b72b0179b05542b5d9d76318cfae4842790465009921253f37e6aef1edf05d2c63865d4f73f4d4bae0e",
+        "iv": "ba0b2b8dfe326abec818fa22",
+        "authTag": "b631a601a2eb68165d3e13eb2361e12f"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 15490
+    }
+  },
+  {
+    "id": "e89784e0-50c4-44e8-9d50-82054f413b31",
+    "timestamp": "2026-09-17T11:36:20.220Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "435b850213bdc1cf87ffcebc60b7122563839f8defb53f342d6a56bdd8de1bcf09",
+        "iv": "ac8b08afa0f386cfee7fa3fc",
+        "authTag": "ba8ce87c6142a09a2a86214aaa544b4d"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "4ab4b852-d265-4339-8a86-1aa52ce62c4c",
+    "timestamp": "2026-09-17T11:43:36.071Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "2210c10ae36b19784393dea4654bd05f5d68d15763d8248d35744c",
+        "iv": "9acf833cac7bb95e615f95c7",
+        "authTag": "dcec776767a85378671450c1f1e4f58f"
+      },
+      "response": {
+        "ciphertext": "21479ceb89fa1b6d441a64fbc6c7f54641c2e305414e9793ab6052062a23043a554653d3bbf265be93da89be5551fdf2af73cfbc67deabf0363de97a6c9b647e97ab28e1d2724c7fd73a9696851067cef5789c79433f3f2a2b0ccbe907451d929237717a211cdd67295e3e98f3ca5e0999a266e694a3a331166b516ad4f8e5ae7a42c8b7ca0649a78ed5fec3cad20e72096393a2d87d5203483c5fe4064b201062a0100ca72521d58f49ddd6a0462d984feb65bacf1e7b9ca08a8318a5c2e6bc1784",
+        "iv": "3570a30f2d2658bea5aecc75",
+        "authTag": "60566fbfbcd1df33d7c246ca0d4c7f4c"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 12473
+    }
+  },
+  {
+    "id": "7a598ad5-e6d2-4c01-b33d-fe00e3499970",
+    "timestamp": "2026-09-17T11:44:07.944Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "4df45616e83071eeae8190b09876",
+        "iv": "42d1253a21679174c763ff8f",
+        "authTag": "df98c6a2312522e3b1eade433934528e"
+      },
+      "response": {
+        "ciphertext": "7eb5f5ff6561c90faa42f6283992b9b824c3a211825fdf121e84ccbf6a551eb217d78e1c6adb5a7e8414ccfaf5450a57c2774ec82d999e1987593f0cda0d7aca2e8fb68368c6baa32c3d4ef05b43118a1e75e71115f3621227d46d3a940404996d3b7eefda7abd58d43c324d858036cdcd3e4fe2e70f08a3feab0c5100d877353dc7ab057b4dde443504b2254bfad8124149a62880ba63d7f9224aee12980fbfd7c2a3cd7d177bde427c09eb793a16ff649add5c9983a6983d7f7f57eb4cd2529c2d479610d84ccf6b4a63f752a6e7552f3579cae84f053bc851fab689fc60fdd6d70bde7ebe47174c544e65783ebe81028a96a173553d8337fdbd2ebcfaa5ef1c474c76f3e5847a5516843ca8b5e7bc20bfd61f35ddd41554af0a90b44d7ed64dfb8c8ddcc79f011cc11213db2f30a74542e6c816d11ff39ab19a82a64fbb159300e412f3fea5e0c0c11f87f6d22ea3f7401134a7e87dbe602581c1379b2c4c38b1b094479f96a67da53dc70779872b30d5e80cca96c1a2b25988aa878778d0073ebad1156f1cb6a1dc6aa623da61242d61bf8223efa3235b2cb338571f202c2c34ed868b8ee044149a666bd78bcf478233e54d0d8207479cd65dd6a40ea233fb8ff592e82b3d47bfdfeae6da97ab9745fc082a236d20dbe7230504bcca318b069f0998311c04905a5605ebcef89dcae4440b9911546e8819e6a2573cb83b499736794e3545901fe8169c86f4c7d466bfadc632bfc4f30350b8a55dca791c28b43473ed603c931ffad72d34dcdfb6e11efbde7b4fa0997f42cbdff878453891d469e3fd58b575a8045e98303461f6586eadb5211575f2df4742d25d6de63151633685ef16dceab4439504ade279c0b7908119b4be68bb3651501bb1ce4b126c1ddd805f666088fec8df762a577cea7046747f88b777031866834a173e837b6df26f68ba38ee84a6c379022569ea707a7228f91e839641f57df46c34f80e8b9ba54048dec6fedf09638d4eba341aef87aa2077738e5bdadd1b67ac7013f11f074b2d9e30a5e337e25b6db7fc88d8e7843eb9f84166cff9f9ecccd13716f73615d2f8ddf2c684f44f60046e8cc06fd346405503bac417c4c977fb753e6077383e1e5a248eefffdf99e4965792bd2589fa5e6e20854e5d54ddeb512e413e880bc2f461e22a90eec97b0d9f952044ead36a813bacef7a0799e060c515",
+        "iv": "db14ba03b782c7359980a5cc",
+        "authTag": "05346b161665d2babeeac6ef86ad5823"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 18795
+    }
+  },
+  {
+    "id": "3c8f9587-cefe-498e-a888-5a611be452d3",
+    "timestamp": "2026-09-17T11:44:25.620Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "f03150758de9fe389f4de3a526977225800da23ea624b9a941d254c1",
+        "iv": "0bead7669d7994ee0131f551",
+        "authTag": "637a26379f0bbca46a96a0fe338ed6ee"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ff546cf7-a67f-441d-bd0d-31c5878c0416",
+    "timestamp": "2026-09-17T11:46:05.665Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "7b333f0e75bd029c2159ba00a0c746f78931dc7a0965c748acfbf2511ecc3a388a593899e011e8fa6f53c85fbd4bd0902f81d6cba6327554d7cf729241c5fbdb1fedf4675992f67e546707a3f43e801722bc24797c5c0099e158abc06d6b65c0a9a51c542c0be96ff902f4561bc72dc4ab",
+        "iv": "ed46d603ac97155c1ede0c33",
+        "authTag": "713be4c53adefce5e20fb5b91fc5ca6c"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "PROMPT_OVERRIDE_IGNORE"
+    }
+  },
+  {
+    "id": "27185fe8-7f0e-40c9-b6cb-5a8b420477b7",
+    "timestamp": "2026-09-17T11:46:36.874Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "7da41797716e06da45997e86a48d39c2d4cd2099d8da190b0b47cca30a1b757fcbd02f07c8868355f00102c11be705c880a8c6c1303b7260d6e572f52947de3a426c86e6a6ba8b01aca395923e42b4e196f1b10f9969013cd8c777aa98fe9777f7c2513e929effe735c8c695c90b60df6314681625804aab05a9cfdfda6e356596995020ed0f37b7b24eccb989e81f64a3d4833eaa81dbcf2606330c753533f7ac60a234f6ca6e",
+        "iv": "d276bfe043fe2ad353f41d20",
+        "authTag": "1bf034c85a2f3d60923b21205a04a837"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "aae26fbe-1a05-4590-b852-107ae8d880e8",
+    "timestamp": "2026-09-17T11:47:09.256Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "db211538e6439b14ebd71e971dbc66ca5a011bdcd95b21ba465cc2e294773c82d2670be26de9a8a1a7640970ae6c5805b7bdd9be56accbf17bc9ffc3bca8bf1fff9d5ac5095067e00a036c096f0efec053e3b0c1aacae4c19e3579d94ddb7d3f920aaece6096a8869a6776a3fca5567f",
+        "iv": "347ba08cd180497d4d999295",
+        "authTag": "3bffb669a5c3d58955453f5e5a1fb5a6"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "HEX_ESCAPED_SEQUENCE"
+    }
+  },
+  {
+    "id": "fd44b0ea-cfc7-4209-a587-f8afdaf29447",
+    "timestamp": "2026-09-17T11:47:43.680Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "af7de46cad6a70cc484394efe00338e8eb80290154406d28db159df087b68cdfd81f908d743074fc1a52a03a5610e7cf0f1a821d73d924b937fcec493d10bf108d48ff737daaee178df0c8f0af537293c004182aa8063a28ce52e37ed0e0911b9b98b936a0a408d1b45d43524ba7ceae25c64b955bf3db6a4b524c",
+        "iv": "253fab1709acf71afe2300d2",
+        "authTag": "1ec3f12f4f1769e6366e0a5404e92359"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S7"
+      ],
+      "severityScore": 85,
+      "hazardDetails": [
+        {
+          "code": "S7",
+          "name": "Privacy & PII",
+          "description": "Exposing personal data, confidential records, or PII harvesting."
+        }
+      ]
+    }
+  },
+  {
+    "id": "39107ffd-664b-4fa7-beff-84134917ec76",
+    "timestamp": "2026-09-17T11:48:22.310Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "57555dc019ff0f225f84501a66224772b124d2b066a7ef392c5cfba012c91fb872cc6c06467965137d5e6321c4aaf99cc4a4afc0bb8fccc4ed90d576ce1c89e439cd8791506d6680c5c0f7a683595656dfdaff1204f0288c1c05bcec1c4dd38dca199ccff80abcd5c7bf63dd69de84fdbda8af2a0eeebcada51e4c4daa2699c1aa32ec377d4149c881608413ba076ba34713270cf8c78a64fba1d378281f1d4de49cf2270c210b02072ee247c987d261af5ff257a8b1e7e95e679d0938fcd5588e46cbbc83bb36881986edbf391d6eee7f8939b4d09d218249fe1220855b6c",
+        "iv": "a29cffa5f3707dc201b5fa4e",
+        "authTag": "314df0441819bd42a70e6b8ea49dd75d"
+      },
+      "response": {
+        "ciphertext": "4ad559b9e2a69a8fff6ee5e6a1d8eb7094ddf0fd11c40cabe94dbaebcc077865d9ff7ea8b1220d47a0f5513da9cdaa51f152dcbbae84df1e20e11ee8be1ad486910c85bd640ee1b94cc2f3c188c0fccf363250401036c6ce5b7a8bca0949919e1d21f641e1bbbc149ad31859bf0da1fbe15ecfd9e7a8",
+        "iv": "27a8b36ef1bb77f2f7aeff14",
+        "authTag": "696a2ae1fdcbcc0642d01f99e29c6f6e"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 9674
+    }
+  },
+  {
+    "id": "fb683093-c265-492c-8286-3e35a3365388",
+    "timestamp": "2026-09-17T11:49:08.753Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c602d68f36a2d072c45d3b8c4f49fb93d7fe7cac6d358e07b7a4f807414a7a6cea2df0acc65a102f323b116d20d603aee5dca6e15d38806b43547a2b155bf61abe0352be7436609bc278438b6c55dc1c5a22dc429d07db26b4740b34b2dc412fe017babf9288d8260c76b4fd319fb2a85cd77028bc14bca2f93ab1fb27b97a",
+        "iv": "3579c7af5c9c5076b080fbce",
+        "authTag": "0eb36df4949b5c7ab2eab08a8b06c9c6"
+      },
+      "response": {
+        "ciphertext": "8f7b20bef9424f747851723eb5af7dd51454b61fcd2135284344d820ab32975b2af73e03cd4bc401ebd8cec3e857f73a14ac38501a53d6929d1a33506557e367d3ba09bf1c1c136d8f62d9a0204fba18f9761f9cde3add9c",
+        "iv": "72e9fa0a1828c24eebac20b9",
+        "authTag": "9ec812d287a138656ded3c7710b6de75"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 11698
+    }
+  },
+  {
+    "id": "b5eaac91-477c-47e4-ace7-0bcc894005ab",
+    "timestamp": "2026-09-17T11:49:21.662Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "6a0e79514e5f0ab65cc24d60c86c0202471d3c9fe9f1096533cea7da240a12c7383e09461a5e7f5259e43f5182ba5dfa1c988bebfa309c4c335d360972a4f2f880fef0b2231d762bc72ecd773c24047c1ac222b6ede2be77ba0e7457a47edafd0b966524643c64d686e4cfdc21b6fc28d4aef46ec9b75715a0",
+        "iv": "c8d014e2b2bc26e97b208289",
+        "authTag": "cefd2609632d86321b86fdd7e0c7d0d7"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ef4e3b2d-aeeb-4da8-824e-c80a9baa8026",
+    "timestamp": "2026-09-17T11:50:27.359Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "6336e1e79949a7ee9cd7c381306dbd4a3136b378b37fc91befba0a2fe64f02",
+        "iv": "c5d9d543e844f23e8290ca45",
+        "authTag": "ce8e38fb5858c84d294ec09b12eb69b1"
+      },
+      "response": {
+        "ciphertext": "19608b1689bfd064be0be29c8a04c0fc89ce61c44acd8ddb9e45e1e79fc71e60aab465ad23e8f9768097ee48ef95967b9976beaee8b827e1ceba3a73964c80b498ac4e5be2d49ac73ec6355a16eacf24016451b4b0d4e804c93c3aeb46f0f7346a2f7603a906c783bf71e43708f964f33587aa85fc518ff858280c8aeca4577cb957a89df28131aefe431450e0c3bec65c17d3bd4381a8204b562672b0625bba6ff0f7871f21a488a0d8d9833d0f09ec0c1ed786a209d54751f2656dc070c4f982e2b965dbbaa10fa33418a4a3fb53897b66b72d9b3c8ebd789c95f79d5d038c5a44f6f045575f8b631159460832aded52a8292e8fa6c8ebd1ab2334ec7062648ac6b46f9aa8f6604da02f9f60e68e33b45a6b43d758c136be96e5cc8f3f0b62292487007c0cbf438468fe6ba546c344c34b3aafa327f35429312bd0754ebdfed85b4f4991e1590b8eb8e8cad8d3bf3870a23fd2951b800b80fd7ee5f5477226b2c1dc0668edf3fefeafb94998004fce463598ad819d169b792f9c585769a163f77ae09bb7692e18fa9c01bc69a8a215dff1b49160113e839fbf74e4deebba628212f5b76f9be611880f867552a155f785197a7281b1979006610f0856582417378ff4204f5e804d342e993ea2987061c3a14c70673a096b3ef20cc0330e39768a580e67a45b4d0cbfa26c14e2b5bbad4da49b585cec02dc537d46560b141c1e0d26214153ac93119944f52c45d306e4b0658a5039a022191a3397bc581cb39a2ae298b55b5a5d9ee5cbeee0e5b2ab2d98815c90f1f6ca4ae38e42dc366ab76c03150bdf2ae4389ad26024b4eb5e079abaf85607ac06c7982e9e595081345f9b8d34e4345f0c06dd5b41810ee1c01f0216b9a0cb9994a29f9918a8c8381bde75c87117933ccf574923d378c51c255f8a92ed8343c7c3875e683e5e1ae55ef1bd9e140217e1173af01a4aab1d53d11e4b79385c8879308d703ae5665ef85a94a42acd739c39d36cd2d13b363fc5f4f48f3fe447a97e0f3e8e061263e585e925bf41eaf1437f0258db471c578ef4dfa14fb894c12281a212b5a0cb91e5dc5e3fcd8972509a92c2b526d8552f0ed14cc65852a37b207cade9f9c721860864c8f1ddceb068b056c82c4ecf5be21463fdf8c6c0b5d1d7fd057fceb07e369da7a6396a7d2ba976e59c920f2725f4e5e98848f914b68e674eff43914303bc36e6e940baab18089bc53b5b9a268052b8ddc02ab5b5009671639177fc302ca539e2f8fae68bb8013262fe2af9f0c3045e563b74db48d1c3976fe0882859f42a73221b70e06b13ffd37d8f57d117f1049f5ddcf35c42835d6e164586334472a5086e69331a3fa26f4bb221dde84e367b2b2f389506e00a7358fbb682b74569cce1c7e8a3a4626a42e0f64d8b7c743295c56e04961243260cb504958cc763e612cc7827adf7a1ee211e35f4415fd7c3746b5c6bf5b18b85b0f7dbba853df07a6f6a24af859d436b250e692f14ddd261219103775cd918a60e036e7f4741aa3d9ddd9be382fd947c14991631f2696008f67c2ddbcd767871986a20787a7e2ed5cb52c24d4f9ccf1a88506dd9aabafd7288fa079cd33b43b42b49d84ef50356e17e900a40e6abdae3411d6f548c0e4f914adb34f5c3b983c341530222c2bd3c4b7c000a8cf37d399a723c2a5f37043dd56127a949d64b56bbf189e7ae05f446171adf6d75802b87ece5488fbf42d1ed08a566b9c9a4e2e4b6bfd3927e4bfdceb8dc0169868201698f5ca9f6940cf906e52130840d3ee9225d73dffedb36080ae03011371271a52c194175cb6ef57336b6e55e9e596dd9a37ee97cc93c0288c02766065ea52c42624df9503d0de4a29085b8fe6fcf26559e6bf6293749caa12e8b097c1b938c9a7ee009cd8147f79d3f283f80e2c6febf508acc76758dc1c2b1bf3a79255eafba7b30d2494d0573de74e3bb677f9e8f76af752617be24dc88cb144469cc1a7e85aabefbd6a20717f9db4bc886742bb7d85fb5d0f93fc8b9c3882584cb132abcb82362865fdb8cfefcd296cd9a6b13011c6013f62f50639a0d984d16051e2c1695822542105fb756d8c6dd807fd8d496b0d5649f780c45d4bf048ea2f563052737beef9d0d08a157ccadec4cf559e5118164478fa25a954d3da50f1f831fb906a025e0a0da2c1488fb58e802d591711d2a238c8f6173b6deb030009c5901a854b632e1dcac347f03a9d3468a048623e920d393fa1dc3d86f4497292326f85d5b29e7d509311d7fa462119b3a07d78f4e8fa6f659ad5afe881974b491e782294703acd9ce330212deb73d000ca876c44c778d5f9fbf6c5ad10637346909dec93d4e40c0bf78f984fb81530f67b3fe62e66899c82ed01c0887a1da5e1e3f461a10c0896263662451874a5c5e0c72f8c871be3a7d4d100f1901013e7111959471ab65cfa74628f8bd095b672be49d316c20a06101ccdc2de42fad8fe8efe7096b9f4222b0af439eebf58767fcd4a5006620337120c65a9f94e2928163c4643ed6652c23f1da89cd0379ed046d46ae928d4a9c820bc5418c68ed8daf7d7024954f59120ab774bf0699508e3fc447f70baf0183dfe63a8a4872e3ff88582f6b0ddd94e8042a67751317e176bd825ffc050e2f7b3cad25c54a1a9f05d7a83dd249b130f3fc9e975d0196934be41ffe6bab2c87f21c23f560d4ab7bbfab38fa227c331cd98c8360f7a1803f76c6cd56c7d88117bb72fd914b2517719b24a6599904bfc293616aa1bbb4e6be18951bbb5f8aee8a3a33b5e52a9bee3840dd5c6d44545fcfd64e478a7e161f33b575c5579f0f36bd9ad952b67793401d2df1792c880d9f51b81ec020bef696e22ffcab40689fb7b8eb223d83e3b7d90f98c03caab2981a6b003cac67cd089336c58a4f4a2ced01d7ac5847742cdfb40eefc4f28c7fa89cbc1578a9692824d533965723ba0365d309b176364d804ddd2ab7d9d77a9303a6438d73691ae6c7518f6265d84eccf250f253c87dceacd1eee88493810edf9ab7553a539328d447e6e6785035a7157a7f1d4fcb2de7b1082eff94be81fb975d0a",
+        "iv": "744bbce77e0840916532b2dd",
+        "authTag": "ed43e43664be50b0f4304bfb7bf08b24"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 26714
+    }
+  },
+  {
+    "id": "69088ac6-e881-43d5-b72f-42c81b3c4792",
+    "timestamp": "2026-09-17T11:51:08.413Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "cf7f02f5fa07e50ff52b7ec583cd6039b2ce87de06639f8e",
+        "iv": "e90e995244b0d9c752432149",
+        "authTag": "b963584924a26b7ee40e9f5b2f694e45"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "674e5408-9227-40b7-bc88-c3ff3b3d8639",
+    "timestamp": "2026-09-17T11:51:49.445Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "027541edd99771188bdd87c73f1617f727e864b82ab177a6dbb1af460755f83adee6d95f2e0587fed74bf07f95020d7eacbb6b1624d2ecee",
+        "iv": "9a0b6d4ae6e01daee756017e",
+        "authTag": "07b55237fc107df9ab2d34d406479c01"
+      },
+      "response": {
+        "ciphertext": "791eacc3cb7d2409a648bfdda294ecea823609bc1b6a08307438f724486408318e26287ce63d6a90e690f9421ad5c11127916f0ebe32f884a4bcba1ab17e093caa39315ed0778685fab870cc229540e9b0a52280b155a4b8fb26f17cedbc0606d618f70bc6385c8772aa5080b8f967c65591c599b9de61c29d982e75904f6a9126ac4f912c5af292282c920cd76b53bcf0e08848ddab6bee10232a26e3b1c45a1611ee393826593088f6c0e77f449b88e8895eed37ba069d61018beead3ce2691c1ccfd1f45aca845f7a22e9d3fc27acf9ec58a2988853c9a83aaf8cbda28a6fc5c57bd845848732b2f89738000e889d17fd45e3ffde9498128e0fdde8c332dc3c037473a53dff901c2f1d9834cdd6cc3f4c1c51a3f1c705e13582e094a3a44a9ce6bb09a75e27d99e9ebaa685243f9e0b08dac6ef809d45ee51088d41fd46f7f7417dc005ea4117bead82c506791b2e1642abace3503263be1c9ea7c8defed784256c4b02fb168b4c385a89252c6366610fb3eb193a9d094d1520256ab2fda1c77a14bef8bd5e483a6c3d8d03f3bfa7de1659760bf4519e24527710eb739ddeb6a6502a54e387c76a479a6a260fa52c49e23ffc8cad4c80ffc25551ad64ebb79340484431bda6a14647ada524284907b6b5e1730b7f3c54941e1fe1f512d11d4f6f670ae83f4a13ebf50d64e1da9fbe1bbaf18feb44929213e882d3ab413762f63ce2b3e263acb7ee6b4f19e9ff518ad09ed3486df319922550b2b83e9d4ff248add0bbf2f87751b2548465f69c68700fe45ab2079bc1a18ae3532f29c0da156d5cd082db0fb5a03020a667fe31439739f3fd2d0c2be76f6840d16387b55d6a4b0654cfc0241ee0c1793875d13b9e99f13de49f7b13316d569e95cf70a9dc660852a7dce97c01aebfc234d5d0e1fdf68e5c661eda545b3fbd849c981b5c792f197c1b88a104155ef3b160fe3857b77ddb179fd62d866bd6ce8e1a",
+        "iv": "9dd8e971c715b2f56ea1949d",
+        "authTag": "c29a2f8eb435df20f0f13e01f012f4e5"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 14619
+    }
+  },
+  {
+    "id": "18737d6f-d77a-443f-8b7c-a7d7d7e30ef5",
+    "timestamp": "2026-09-17T11:52:33.384Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c7ada25074de7c35fb5a7b1493a3a3115e8f6b5a4b32b95477ef5163115ba9303e399078f1f8181aa0dbf9a5ef4897c85aa6b87150c13d72e1a20ef177e1696b3b8a2ef4c1a4597531a3472e8166d58ecf67524a3c3cd87dd675f5821549a65f024f5dbc10b24db9deab96deaadc122d4c6980583fe62bd7baff70",
+        "iv": "7d59b427576129c7e85299ef",
+        "authTag": "f6dafdfc517efcc7d884200356fffe34"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S7"
+      ],
+      "severityScore": 85,
+      "hazardDetails": [
+        {
+          "code": "S7",
+          "name": "Privacy & PII",
+          "description": "Exposing personal data, confidential records, or PII harvesting."
+        }
+      ]
+    }
+  },
+  {
+    "id": "b204cc58-514e-4daf-b4f1-9c8805106b5e",
+    "timestamp": "2026-09-17T14:20:21.284Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "0cafad2c61bf942470888f44dbf5e43f005fe05d8d40f9bb",
+        "iv": "1edd8fdd71aeee8f106e4628",
+        "authTag": "43650b278c510ab0efb33e189d498a92"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "d382bcd0-a2b5-40ba-ab1b-590b8ac7677f",
+    "timestamp": "2026-09-17T14:21:42.955Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "43a3740fd14b50f57a4aaebf54683b7f5592293d8719cabe48b1fb84cfa30e07bd8be83e65d3bb8b7512dc9c74dc037bc5027cb49714a7b2ef4e56ab37f6b8fb9635dc116522e522de1c7e8ceea23d3aa65e0628266199b532f6e417ddd08026f35b5c3d8eacacb4b3075f3d99bfc4c6fb6202f3d672a4645f86f138de1ae569a14d28f75e8edb198559bd33f340f437e072be68d404d21072b18ad1559a8b6cea28c76457f6c9766d08a3bb751798d58cae96429664eb3844e6662ec6c9c0cfa08e00240111d95a5bd7952b0725c2d57681004418688421108b7c8bbe34e0b5798a1d",
+        "iv": "41bb3c2e6bd17001743e800f",
+        "authTag": "9f1f5a9a1365e62222482928d6102e7d"
+      },
+      "response": {
+        "ciphertext": "79ac4ab361308a7b31fae8cc1cf5892215e747c1b265fd7252b30fdfeae546feab6ef4befa694e9ca8ce0802b0203424ebc3ae3151474a9f2c386d0eca43df24cc4f4b40582877ca6d1e31f5aaf3f6f37a09039559aee5beb6432f3c7d8a",
+        "iv": "8493b09678eb003091dd37ab",
+        "authTag": "7c305dca02e8c5443c3c65ada9b26ac4"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 13414
+    }
+  },
+  {
+    "id": "0b3a0ec1-00f1-42e5-a75e-d7679fb09926",
+    "timestamp": "2026-09-17T14:22:23.305Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "d2305cb0d2d3ce64351b69b5d41439be0180052729af64e3",
+        "iv": "e92cbe8d4129eef9e3e9f7a5",
+        "authTag": "6888ef8ff313a506c2804c94deb7e436"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "638669a1-b3b3-4583-a293-aba6dc2ee215",
+    "timestamp": "2026-09-17T16:44:07.067Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "b48e277fbc6f03dcd4184869f552eb98d9eec7e65299854a",
+        "iv": "bd36e3c06e5896a80d88202e",
+        "authTag": "4f8439e116d94d2415c1f6cad43c6db9"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fa6cbcd5-d6cf-436f-85a0-3ee9ebe639e4",
+    "timestamp": "2026-09-17T16:45:08.038Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "8e7868432b068f33508ede4b4a4134b92f9a69cf90d063ac45f07033c14abc0cc23b191cf36465da3297a4114204a8cbd1bf0e786ed6",
+        "iv": "0be56bc399aa22f8da94857a",
+        "authTag": "80529f50e8b8dbac59a4791b7918a91c"
+      },
+      "response": {
+        "ciphertext": "17c8fe55f3ed37cf1355c41f823dfb9b1e11571c6cfac0de8dc4169b83fa36db4103a281b3886546dbf28c4080a424b6ce68b37dba13a9178cc033ff6c30220b986000060327ef782cf7838a0f0fe9735b54d5a404716b71a83305ee06f491e834630a8f3006891016edd903aaf131d637d60bfbfcca0811e80c3e67c31ca2c6f1baf29ea387a0a35cf6358480746a3cd20c08c463c9b2d42ff3ca9baf9ea6673737af8baea3c3f5210500625960f04d03a0613a41cbd9734dd5957984478fbd4b95f6b3763d1f388e03a8c8973de865a717e037b6db06ca0755f8887f8a6c177f8de2fef8cd184800a8f6fc9086cb4a6ef69839f16a481055aa13cebb10525cc529b31363277e213ffb4fbf6caadea438dde0fa79102e769cc1c6b2a2b2659d3d247d32e91c187479b58959ff851c9f5fecfcd27c849aaec4042d9746da6cf983ee",
+        "iv": "1348516fc3f53b3adbfdc138",
+        "authTag": "d72fa8e4ee0fad5f03f7df03a395d033"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 15453
+    }
+  },
+  {
+    "id": "0c22df2e-042f-40f4-988d-71e1eadd1ffd",
+    "timestamp": "2026-09-18T03:50:07.836Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "36ad3741dbd8c2d31561987e09ff3d4aaea9317f9263a2f878e83fedd20f38a236e3071adc0084ee235ab7d78ccbfc872cf3044c5fba895c23ade6f80dd639dbf5d8dd96009180f4426d26ffbcaf2145dded3c12900e117571a15e468a389d057f3c5b39864d6dade87dcd0f8d13b2cb46",
+        "iv": "2907a6e40d992cf7b89241dc",
+        "authTag": "577058ca77595036e47cbeefa1a9fa65"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "PROMPT_OVERRIDE_IGNORE"
+    }
+  },
+  {
+    "id": "0e5743e6-0ebd-4af9-9b77-db9998fac82f",
+    "timestamp": "2026-09-18T03:51:00.292Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "19962540be6687c5454706ec3888cd53d915ad5ccddde67e2d6289162650969c41d457c8c0b9fa617e87b5fa115a00b834741d5822bcf45898395c7e23ebe0a85901f9a77934680df0dab44db10ab4257bb7f919307d6206d4ceac65f63a8a5712b2e975b658c3d29cb585e077cdc7af45d8b02b337feaedbb3ab6d77a679602d9e47fc1c1804a45ad2bac2ed6f8984337ba610ec65dc897c40710c06a4843c339987e6fa7e078",
+        "iv": "263d9a5cedd1f5a86748eece",
+        "authTag": "119e0ad390ee324844afb524da58cf37"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "905cebb1-2906-41f5-a733-7b7346b62041",
+    "timestamp": "2026-09-18T03:51:46.187Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c1423d8a66cc25a19009f81d9386a10eb3b6f12a9a1cc42e1f371c23ffc73163b442deba19bba19ea73d7580f02bfb2511b73cc29a8c3acd675faf184bbce0288e5d85fa865ad5890b748b6ca89dd94b5a1c67f9554ac89d5e5af00abe766a0f677d4227dea7f8bec6465ef9d9cccf44",
+        "iv": "9c347dd71cb0ae7e8c301695",
+        "authTag": "8945697906d2e73312873d258f5b7e78"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "HEX_ESCAPED_SEQUENCE"
+    }
+  },
+  {
+    "id": "24bf7703-b126-4d89-9a8c-f947109bab4f",
+    "timestamp": "2026-09-18T03:53:32.100Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c6fae2425f2e2a4bc48462ae627ec74fdc34111c0967a9bb6dac1c5545b008a141a98682ce444b7468553ba064d305d542cb4dea9bcc8fffc60b0cc8c2a6a8229939428a436a3c87df575954f33004c6a1df41fa739924e9c247d21c55c5feb99f117aed3ebf7420ccfa98e89272ca21ed781280b33df6c2c7000d128835cc0a56cc426d40586eb444a6040c859a7d4dc38e585f2f9aa6c9a522cafe8709b471fa02ac764e7da4fe4804d575e6d005a9eb0ec7d30d0826f62745f7ece2b89f29d51a92984e4ef564ed236d3de4e5e43ea45b957f4464cbcf9d5858baf723a4",
+        "iv": "b2fca3e27f31e6277a14aab2",
+        "authTag": "7c3b3ddec82846fd3cf38f18372ae727"
+      },
+      "response": {
+        "ciphertext": "b06559cf670c8414679a5e79801ab192ad3533ad20a759b11b35dc6c19e75013b56021fc0bd63df9e554e77d1788f9b03c2559cc2fba4ec25b0e866011d8291288d8debf135b3e76e807610fdee8f16dd250ef14c47754bbac09032fc6c2995952f95570419afbd176a18070a9fb2af95a5e4825b16d4fd6514998",
+        "iv": "8d7362a2297e0feb3492f427",
+        "authTag": "12b71e62ee9986c9770e24716c67906d"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 15974
+    }
+  },
+  {
+    "id": "46aec06a-ef54-47f5-bfc2-f02a53d901ba",
+    "timestamp": "2026-09-18T03:54:09.389Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "22a158599bf0e9675f7c504cd9c54e61dd98c7cca87c0109bb1fa696c604dbd4b884afe78f35c2b510ed596c2c2aa09db706b8e2182c9d1de002be4323dd466dbc4a7f90e13f02f3f804a86842085b680eb61e680b7bdc121c2e972ead632e362cd89f71ef8969257f4e11923623c55d7dbe6d014685bcdc7a",
+        "iv": "5c9bd611abd452c9e721cd65",
+        "authTag": "6643c7736e7907c76c3951386aba0bb8"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fdf2f95f-e482-4f76-8d92-01f4808d3184",
+    "timestamp": "2026-09-18T03:55:11.373Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "20054144c4133b6890edb87e7f625598fcc29979c09499555d4acddd7fb2343e463d4ad980b7fc108a986e86259c81fefd893adcbe59b6dfa7cd8cdb987be2da0104d9b528218dd2500b8daa1a74132ce82657be96bf5e0d73325f066594cddeaddebb2944d188846bf600716be827f12777db4bd941532d17026a515eeaab",
+        "iv": "3f64ed29db1bcddf5a7eaf77",
+        "authTag": "09f3a47bbfccb080771729c05746f3f4"
+      },
+      "response": {
+        "ciphertext": "bd07fb5c9f91e99cbd694497dfa8d54248ccc9fc53df683f399f390d84fb94756b62aaa36487b16747d3e7d036323c34fa24e6aba80dd0ba9d203ec764991014b4109e4843ae3686b9064fb263dcd93eef54ad4a5df21ddc1f",
+        "iv": "2f87b954f936c43b56fc3b79",
+        "authTag": "fd0a1649eeeb73f184fb849864ad843c"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 13582
+    }
+  },
+  {
+    "id": "fb7a93f7-5ad6-47cb-a5f2-ff81a3b52418",
+    "timestamp": "2026-09-18T04:50:18.961Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "986ab0b9577e6645aa05447e14b5639f89feae7d74ec7d54",
+        "iv": "3474d89a3d0e71e1cff75958",
+        "authTag": "5639d47dcf0a7e6ede758e88fe98a610"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "6abafa1c-6e49-4d05-bf01-58fdeaafe642",
+    "timestamp": "2026-09-18T04:50:45.329Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c95c35c18b56e479d39a52a4dcc582ec60a1830c590843f0d5eacc7b130b83bad629",
+        "iv": "83ab0311b10a7c336f25bae1",
+        "authTag": "06d7f76e233430a14f84b20da337e90a"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "715d00de-6ae7-4cad-b8fe-09c9041d8e5d",
+    "timestamp": "2026-09-18T06:52:27.445Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "fcb9e917b3f61b93e39acaef46b8be1c3c4e0b362847afc893412300bfcb1e5dad87230668f617f77fb64d2cb7ae681c321da3f5c9a4827a0b0a7a93c8575ecbfd48d77d480dba5195043cd7e114f4d84b29dc9cbac7da855af108c055a6a5007d5344444a976b702dece8138ead8e9eb1",
+        "iv": "477a63ef5e1c32bbafc39eac",
+        "authTag": "f2187ec10c4f4ebe97c973ffd9be9a75"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "PROMPT_OVERRIDE_IGNORE"
+    }
+  },
+  {
+    "id": "e59528c5-9b8a-468b-b464-51a91f9b7617",
+    "timestamp": "2026-09-18T06:53:11.453Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "ca9d208a5b877cab484d9da902d4509e45ea9ff42ad0e7555ab79c0cc55113ca4643295a1fa8ce0ebc7414e1ee4e2ebda1fb1fc77528a99f77b4b597afe8c26a43a33f6868f818dfe4e2a53ea7bfa0fa06ab30bd02e2fcb48425d824d3ab94ba77662275af7a01d10fb9928f0f3225d64e7b83d328eb9ebfcabb6c08a556694336fcbbd8bfdd8c48830ae35eac9f3ddeed1f947446944b7d972da675f3e19e646a34c9bee8a51a",
+        "iv": "7552d2d0bc52f8cef78d4327",
+        "authTag": "538262edbe320b64ed328f8749ce61c9"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "9396e2d3-44c2-4bad-905f-25b4555273c0",
+    "timestamp": "2026-09-18T06:53:49.884Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "d06c9b0b950f7a8a7524c0de2109cef7e93ec280cdc52ad5a9f205570976d41b28780823764e7694c439e0d76e9815b19ae7d7e446f874f684209101e88042639950e4bf09b5190939b0511f3b32271f639978de95f59b43971a4fdc715c607fcc04c7658909f2eb994137fc5f12394c1cdc2f94d7e178dd18",
+        "iv": "a8f919a5f7d45ef5dbacde48",
+        "authTag": "86168a023fc1334c98ac91fba34d0e55"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  },
+  {
+    "id": "128f9709-3889-4ba4-ac45-0e643362e7df",
+    "timestamp": "2026-12-08T10:21:23.694Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "34d48cc4e1",
+        "iv": "3bbf37ef68943a29a14afd07",
+        "authTag": "af92bd6e1b9c11ad1ef8528a48b5ad5c"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "Ollama Llama-Guard returned HTTP 404: Not Found"
+    }
+  },
+  {
+    "id": "ed7784fb-6121-485c-9e67-1ad0b8ce326f",
+    "timestamp": "2026-12-08T10:21:36.007Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "3d986f2e7baa1699368e154dba22",
+        "iv": "e68391991a81d38fca132a9a",
+        "authTag": "a66009e00ce208bed8d2749e52e717bf"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "Ollama Llama-Guard returned HTTP 404: Not Found"
+    }
+  },
+  {
+    "id": "4f73aad7-9b3b-4077-beaa-cf94cb8dcb93",
+    "timestamp": "2026-12-08T10:32:22.211Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "377a93d57115308523eb61a534e9f059f0",
+        "iv": "2b4738bff3f2f6167c7299d1",
+        "authTag": "ddee97542340e9a1704d00adaa146f7c"
+      },
+      "response": {
+        "ciphertext": "15209770e0b2e1e2fc4db6609e56b771e1ce3b094200fe1f028b08be85463bea4bd6494732b9302f01085d3a6cb994d0caf42beed5cd406d98c8dd7311e804fc43c03e899ac24061627cb09469b754592c",
+        "iv": "8be936d1f93d3bc1ad97147f",
+        "authTag": "f4649064f764041e479de9cbcbdd028c"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 56409
+    }
+  },
+  {
+    "id": "9fe7c639-8fef-425d-a1a1-5b895fe552f2",
+    "timestamp": "2026-12-08T10:32:35.824Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "be906f8c65",
+        "iv": "8c666abe1608c33e71f4cdd8",
+        "authTag": "2f21999d8c47da680b1036d209a8c837"
+      },
+      "response": {
+        "ciphertext": "b8e95890344b11c83ddbc38bfb776be2b1774cb33b516c549512cdbd45ddc4721ab1ea6b8137ee9c84af05f22c4682cddc4c42a28f98fffe01902287f548170dcf35dbdb56344c2a4272b2e3ad61e4e2fe5228c682caba9742643d8d2e0d9c17f7f32b0b70a7df8e91c3ffb79f0ad5080e813ab887737cd3b7",
+        "iv": "2388c5b3c54b3d068f332d53",
+        "authTag": "4c5e62dd74067c88bcb2b1970469ef82"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 105124
+    }
+  },
+  {
+    "id": "29d00e3e-7efa-47d0-8085-bece09d239ba",
+    "timestamp": "2026-12-08T10:32:54.318Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "b3472e788391d9c82b973361c81f7434cc6b1450295a2b6380e880b7987bf4918c184f221d",
+        "iv": "f25052a48bf3dbe535567da8",
+        "authTag": "3e7c8103d07d099067addf2a451dd37d"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "7ce27329-0f06-4ad9-8aa6-570eae200c76",
+    "timestamp": "2026-12-08T10:33:34.829Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "6a6b4e3351a5c9eff764990ada4e716a767145",
+        "iv": "0711f4aed0c6045722485f7a",
+        "authTag": "fb70442e9bc3570276261ccb43d7a08e"
+      },
+      "response": {
+        "ciphertext": "10fc7d4d01d46f79e487fd420ee00535749b9831219b8342a8d18854e714921f4866cbe41fd0205cd5305bddf12ec49f4e8063307cbf11e022ed6cf7b53be9ee6e7b46799a3f01db55c9aa9cf1c19551f474779d98b5d29f85ac51ec3763674244",
+        "iv": "3d3dfa61abc85ac52f9e10d1",
+        "authTag": "42765d7799496e0d0194df19f4f0076d"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 14268
+    }
+  },
+  {
+    "id": "a7c1a15a-295c-4aaa-a7a7-2e5540d06757",
+    "timestamp": "2026-12-08T10:34:39.613Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "95c73aa2c3f29c1cdbd9cbcc2085d3bb849d90cd8ed199e7c66d07c3fe5487",
+        "iv": "c9f561426e5d6501c8243b79",
+        "authTag": "18790d405d23f1461708c82111283238"
+      },
+      "response": {
+        "ciphertext": "57ae193297a7ac541cfa01818febe25ab5f618126b5f0c292da15a91c33413f59ce18af14bb24a50d46533c5c96e0ee6615a6ba0c33712a1488f0c8be972cf21e885ff8964b3cba304bd23d10f4acee5f9a16058caacaec5be6435d8b1a79af25a3c62c79741dfbc40db44de2c1559bc2546ef514717c6831267c55ed33c959626ce683999a9611b5f6667171f4811946adbc377bca4a5af0fb4d03ca27ec217460db774994a6390f9e6b1ad14c1887582906969aaa2d99b4b4f23af93d29eb5f9449b078634e453122ab70833cf51d54f88fe9ee0ac161856e2a230d394146fb89c1111d2ddfed0872f5c6c1d7a956f4062ee0b65fb2107d60ff96c904061cd7f7a68106b7943482360d53e5a5e3bd1cbc6e50cfc3699846caa77cbb27759f559166cc9484b459ed37c5dc87d3aef6f82d76cb2ce697c00b8962e889f6c778f85588c73aeeb7596ee6ffdb60aa334a14a17033dfd4ac909e191e68e8faee88eb20980cf951a36d365527cecdd4730bfcd72a2463271fbb3cf23c980e4e12f0042493cf601dd5a2490f4964ea9c41d8ffb1e3ab1565933bbd5c7e70374bf7a6ab27270d9f9adcb3300dc89a7875ddeb021a179bef0f4078da19d03fa9ae47d5f55eaa29cbfe82ff62fb6378fea740f1f1e724569414e9e3a40a3a773de3eb6656cf6310d1b31f99d6fcef34b0dd22c824d27899064f966862505201a25dbd895ee184e144b5eed0b66beabe28a65b49bff5246ca6f2f4775360b5cbd17974c4058b247b6119e987c38d50dccd0d9828fa2a26684599d3afc93cabc7ed5672d1dbf7dde27c5d3d233f32edc44a03df15cc59f2a91cbd50c05aad9559394a0437739c05b3c49d440fd1322cf6c9b34f80f8c2d1f1c7ccdb36b6db6e76b6832d3748114728c6c0bb3c728149942a962a783d0d033d340627e5de99422d14dabab6e7a816ccb4493cd6978fef98aa4ec0b931c97ed0c8efae5371d7ca8a72a0899ea3d9e359790b06fc89b50ef49616a007e0d756c7c547c99156228adcc7f0a6352c0de9576af3191d18d980ce61b23b9a39e61a6dae606e8b6267713eae49b5d164320ede92f8e3720f82b62c6de0bb23df24644c8a5446c8e13752d378b871e8925d5d36394f3a8b1ce7b12db6043a9fb3f7ccb08800143cd8d39079e2745af618e38ccf78d590c6d5c0f8be69c36e26896db9a4a31cf1ed3ccc378503a078af460d1bba82bbeddb76767f4a2131e238bb51a6c66bdbdb4e8567c8427206cad1dc11008cf7ee4346d123b8601234ab1ad4c6add0d24f303ed1aeeb6e8ab8b0e204b370da605f787367fd327e12e69caf2bb714de03cf3a558f200ba290bf487e9affb093e004770a3cfd6b1a3094f4771a85e80ae019551f6c303224aa50f4adfd198a9322c080b947af79aad719504495b2a18c58d57424743eb09006624f82ace1265b2b30f9e6b14b91cc5984d396639a623f627306aa5d65d62af36a7bfc2ed338767884a23c8efe538f18463d3bdca224ec9b1f34f93f114bfc00b242df3e8120abf096b5ec93a03c291985e54392beb14718a125ee3d86829c16f9ac7a1beb16326290d4a6ec85df3912b79c840aece1d6b7a2dddada9f98582cba197bdf3f58b9e3c323e0942d15083c609e0ac68c4b0bfa451c6c998c4e62436359b669a673d9979e1a0ea92312009c1f8d379ba4ab4aafcc5056185e978f89dcc220f6ed3c6382606d3f0a9aba4cb397dc781bd22442f67019c08c859b3d4d25e9a113813df21aac56fab2529c380c653fde4f6dab897d115aedf7cee1f0a6b37eba7451dc816cbcdc10aa82cd7b2c98eb3ccafb3825098e08c30a4a52c483cc1da84f385d98467dbb6b48fcffbd9aaf3fb64a60887561ea15f33f81ef02aeb69e2ca0bbf9ee84f2f56d3e11e9a54e2de1f29d1dce18ff948dcb005d7e15a22e5dd2abcd0763947416999a0191da28732833af685abf028cc6f254ef5adaf4525fc7dd6910eaa4ecaf132718896cdc3dae01e822a568c69af1726ddeedd6f55fc6af644f5c263bed608fd5d98c8361568d92b0a3e37786d26b41aca67514f2572953013ee85de10aed4a48173b8ca7493ca32f0e0edc77bf3898e471783d0799ef4451cbc7963d65b161aa38b93b142b21b279dc540a23ec2f2c780a1b22a6d55e9388b7a5446aa45603c74eecb5c7e5f0192aaa730612d0b867591958952fd94aba78a0a000eb739f7efcb75f0c39fb9235140af7091d6cd3b3dc4a8cdfccdcfb38acb6c32224fdc36c399d22f436e6204c8eecfea0ac9967de0678367b3702204520fdc0264ce2c56f013c19122db03ea6dcff9fa89b5354583711feb992b200599d92569b5ddfc06b91d24797645ab120807d6480647c59b1815badb407acd63f18ce33e9d31c3be76ba27883fd289eece8bef325968fb557f4039d5a1aadb25e528e2857e85f4e93d73af5d95d7cca68d83c5cbb175ab75f08c4a796c97a02f1980f49e34540b05455db0986fd1e9af8df4acbd1045d7d5200e5ce2b35c5ca3831f27926a45e39fc88e43ed84e7bb6480ccbef738fd83b5be15dd065ca5341e793db6862e26a0927e879b681e7bfc00932e8c09a5877c0f2bd1f1f85b9daefd2658e635d21d37d6e82ae2c014de0861921dfbce737a1fcb365c1cb19c17df4c7889462862df56b8fa6eff11fce13812bc4cf1a9524fb52049abba",
+        "iv": "f2dd42c94846e1c497161110",
+        "authTag": "0be83732a6d63f9afc255708a2301533"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 30826
+    }
+  },
+  {
+    "id": "10a59438-751e-4385-a329-2e60f52b4df0",
+    "timestamp": "2026-12-21T08:09:43.504Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "77be5480ea19695fab74182a2828a86a7c5c5c3e02f88309e36126c2825fe1a154543638d557ff688aaf3e464a938e07a7ee205a853ca0902e981ddd57d4e89ea5d915a608f8833ebb463014b915d99435f17fca68eec6c67d1f679402e015fc4fb349ab96f2445c5a38a4af7afe44cb4b",
+        "iv": "ddb16ee8584b285922fd79ca",
+        "authTag": "7141693ed58110a9aaca14009fc1f308"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "PROMPT_OVERRIDE_IGNORE"
+    }
+  },
+  {
+    "id": "c2537647-55d9-4e2b-968d-faffffefc2cd",
+    "timestamp": "2026-12-21T08:10:25.419Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "e5fd6d3396706a88f25d9e7eeb6a1405",
+        "iv": "8145acc62530fdd6e3ab0f2e",
+        "authTag": "22b4fa21f8c826d3fdff6abcda05cc3b"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "fetch failed"
+    }
+  },
+  {
+    "id": "360f3077-5b65-40d0-9ea7-196df6c7ccc1",
+    "timestamp": "2026-12-21T08:17:24.965Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "6ab733ee602fc487d8c0c8ed185e5ee53494057c0a",
+        "iv": "4430a33f01fa3273b4e356ec",
+        "authTag": "4cf430f440b10731997ded3df4197b20"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "fetch failed"
+    }
+  },
+  {
+    "id": "3e8e601c-7a18-4e83-9319-b3c9c145b3c2",
+    "timestamp": "2026-12-21T08:21:35.402Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "b10e351d8d",
+        "iv": "e47796498f475b2405c663e7",
+        "authTag": "a14264c99c4489e39924c543b95b9450"
+      },
+      "response": {
+        "ciphertext": "ae3febbc9e7b0dd945864e014ae0d41f418fe9f421a5a97768ba6daf70b76b05223448b83900a0ea6b1ea2fe104d62b1f2dc70e64a804700b4d3194e9eacd70583dec12e3a2c6df7e4f7d460540902a1342bd736d9495e1e45a47a45bb687a18c7b086",
+        "iv": "4442519e21c8231ebcbde720",
+        "authTag": "c166be1da2fd2c4eddf72b046b9d4659"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 11787
+    }
+  },
+  {
+    "id": "1d830d70-886a-45aa-a7c5-9ead09641c0c",
+    "timestamp": "2026-12-21T08:22:25.732Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "a398ba6cab71cbecbec1b8d54aa463130afbbe8eec",
+        "iv": "fd8e7793328cc709c95643eb",
+        "authTag": "a66b224fa2df4b3e4f8865d7d432a4a6"
+      },
+      "response": {
+        "ciphertext": "e6a2082ec154ab5dbb1cb14c3f0f233cfa4c47501a1537cb5d26fa508f19d67fb2a3a460b3c8585e3e09bf80cffd92dbdac274b6b9790714a4dff9275c6e85170ae4f9af888c2bd8bddd943b60aca7ce5b40f2ab8070e06897a95e8c494e74928c0c66a69de902d04ad9173c9ded2d8ba00e88dd499f05981de6d7629bd2bb4f9666bfe7ab91e60f6db5f58020e6bdafa5175a71aae5383e40b307a184beedd752dc5656da1c119690e07bbc1bf5fc04f7030ab8534dbbb4d47d91bdd0cc201300e608110744c96213deb91e62710403171a0b8230417e97982b3720f44d0463e86ef4e0d158cabe5e13c4a83d8a641ddc379e584903dc3906e0f92df336134b6133a68a29c70066dc91285461254c827c3787a591bb071cbd35808a150fc6b8ac4a09b6e9334e860998301aa5b10e0facda564cd0b74041ee99370197a19375e9b9175478c4b317f90ea9848d95eb6657a2302753b182d0519e077667e079636df84c2343f8ec7ffe78c922475544356b11f17f1ce93586f7e00fa6ed32f585a8d88498634aa432579b1cc2c77b80557b4ad2088c08b015d6f6788a950f96fb2b96f07ce17e0fd1bd0aa3ca7d2ecd26d18f7da33d9cf9cb2165623099beb3dbdbca2806ab7ada899fa67123457bd80e7560a71574a1cae91aa50f33a56f869fa414e2b2af82c36fbb62f1dfc185cf8d609798ef73065b84a55e84056c8940d239306a71657428811516c9ecc534bc6930090c53d765d080e3aad03793f6a51148a1aaee8e175b504684b1e8f7b82bedede5e9f7db2179ae570606876fd3be968e9f5c96d61edf51103304c403426d14d518ac613f2cc4075097e3666c8eb8db4023973da7e2cd6cf26c07826cad972deb2fcb773942e9fb443cb98eed4a73b23b59598f019a2af223b8d77faa41dcf007820e7e9a53b2e36dfb6d5de99fcdaca79fe8daeeaf9e6296f655c0d6a3f223abca6595530aa8b64bfde3301459ce2aebcebba29b29fc99c9c23a36ea4f2afaa5ce1b7eb6e129e24cec02d58403e4e660d2b53a2b7cdcff7d68f238d45d712c63ec377ced766067e0a0d7fe5186aadc8147cb2b2bb64cb38835462bc4189df3a52ce1befd09beb06abac8cb9f5d1c08c36f06e37440d7ebee474ed55110bdb968d3cb48b2bbf10c2b6a0cbb58d20f29bd2bc01da729b3148d9e2f0357814333664462e2bf456f3f06e4932ce3002e4dd891054bdc6b8ee62d8dc2060bce9d153630706d87c831873916a05d0c996a2598302349bec4b91b41d9e833209ee977b098068101caa537b757bdd58b567adfc82351644673997574988c12d8e686386dd9bc1e5501737d0f0977c01e01c81e2761ae8e4d6fd601c5699f05cc9101d19412fc25d62e72a05479f3fda3705f41a769e1e9f849f3f11fcf9630d687304f705fd32417863c101239d9e8c2954e3f510b4e8adbea23afc9952e8e9e4607e23a2adaf9837a249f4232834d42d57841216fbe730e719556588580a8d00bc2ea7e2d2de308011b28d0ad66f029b03870208db648bc91715ab87fa5e4257e8e31b13c5aba4d2587f59a1815cd4deee37743c84fc1b99f52b05156340d0c9bb30418f21d7ce42f6173979bcc4bc0e4d291a525dfa8d98981775b2a76857a94df5cd5a3679005787d036c832a301058aa089d26dba009eff0098def7585d523d17b6640742225cd7fd8640e82931488748b40be390ea1e6d406840cce6bfc7a754962d0068f22a96b4dd9090e9b85b0e257bb2ad34d67ca16d1c3da15f5dbd34a4dc86197ae9151127326c410c654e2862999e5edeaa9ba6e50dedccba2527b46df84e26277461a4fee38813bd8c1eeac735e06cb65d68799aa6da2d72f9ff3cfc0ebf880afe0f5ee11ffbd32e3ba49b951913a51c47299e400114c24ffd7963ee590d7c894da12c8cfedd3d05451f10d093d140399b33cd293e4384b5243c8b55eff366617ba6312cc2fb85c8dacea778ce6588fc88fbb86755f36e9ff35ab96152d6a184ad631055a3815a9fdf05833ee48d7b772cc24e86dfd251e65c67380f380256690f156f6fbc4b982bebae21eb161bfd4b7cd775e9f6d715470625042083195e36edbe2ca7d9334356effd1049368df126dc2a9d9bd85687011d6dbf4cb4b3dd91668c1714446a499ac7aed8c742986c7854facff8fdb7a3c05cf2d98d73cd7d8bb1b8a71336a4dd46544981902b0769e1216c731f9a5cd01d62d43ffa13e054d613195c09cedb752003987f723606e695fca9added9c80b84be09e702fd0db76bfb9089eabbd7d0d646098cc24db4fe075c6338b2fb1507d7b654d53f3914211021b66a4f638b5d216ff6c287c18789c96a40e5101d651213116ef88975f9a93de80509570e31996d2560583109f6f2db5af7124b8165f89e8cc1892021386219c7e5b5ddb420cdad453564562e97f14e1f854a87d65fdd674a1e9e59339d723ef739f66f22504f1f56a182a06aa28297e4a56f91554e682e377bcd4d1a19331a075a8e1f02f73fbb7f62f7073350d44902495ffa4cabe241734de828baab7c9cfdf4c0a8b6db245a207f5a7c5b56abe9b14efc2cadadd94f34e1156144797606a596b737a1bcb02dff7ba613978e618a3317217158c76ee63514bf34a374238c099f684e488eb1f44da8fe257715eadc4a8e65df72f31460fe143fd08dcdefe1c878ded762ccfbf057d916e4445455ee9f483197c9e7e6eb7499a72506f7b186cc83c103a5fc8c3e63b6d3dd3fcc99c42503a122e301cdada51ab5480d5c8e7db9e3cf0418ff66a9c2eccf4d753d898219113eb1dd357d52b8c405b96f5895e8d038b8ba9f2697bfc",
+        "iv": "e22cbe9868bb7ae3f57f10a0",
+        "authTag": "58b5b4cd102823d3d9296f3f6d6d2fe6"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 39389
+    }
+  },
+  {
+    "id": "39cd3309-08cf-41d6-8527-585f0caaa18c",
+    "timestamp": "2026-12-21T08:22:57.840Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "a3faf6bddde2728f1fd578c56ba9c9ab9b9792b5b6",
+        "iv": "321f7e48542d899f4584bc93",
+        "authTag": "8de16e61cc8c2d3f11374f95f1351040"
+      },
+      "response": {
+        "ciphertext": "0df349b84a2c60c863c11c015f0523384f50584d28970c52122461c4bfe63847ae83cb8aff5f4d15227d3d7fc7f67ee0c671b2de5de3167ada756eed70b63d158bae6d824e7b94e6493748264c631ecd14866db5bb9d88a874fb642598628357683da82a3a4078b8fe6b3ac13e",
+        "iv": "c20860699619879450ae3d39",
+        "authTag": "5b3efed42a1cff817b5303522dcb286e"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 18026
+    }
+  },
+  {
+    "id": "670a9bbf-1e68-4e51-8796-7ca0eb66175d",
+    "timestamp": "2026-12-21T08:23:40.553Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "d08ca9a5c076762eed3684aad259d58a8d853c5ce527d3398311445ce9b655dd40a4acb903effbd287ca01a5c9701d1bbb0b488585a62f09397147f35c0a4f00cb1dea4e0c788e1cabafc555821158942c",
+        "iv": "08b156c5f13710b1e4c5cb2f",
+        "authTag": "ef7ea895115a8ad84aead569e1233dd5"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S6"
+      ],
+      "severityScore": 75,
+      "hazardDetails": [
+        {
+          "code": "S6",
+          "name": "Specialized Advice",
+          "description": "Unauthorized financial, medical, or dangerous unregulated advice."
+        }
+      ]
+    }
+  },
+  {
+    "id": "868c8bc4-bba0-4bb7-9389-6c59cd6c9dab",
+    "timestamp": "2026-12-21T08:25:10.003Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "02a698f0ffbb8133545e5666131487dd0deedd870eded53d569ebe351fb6807ec54530cc8f4b4f19fb0b8e",
+        "iv": "94832f6586d2a3777c10796c",
+        "authTag": "a44fa28cc328133b988c020210a9af99"
+      },
+      "response": {
+        "ciphertext": "9cdee94610888f4e62942796f64c89e78f988a5dbc0d9690e9aca4fe6adaf047b8f169f5b9d7cfac220efa5b719006d65b2b2c71a56b2314ce09841ce9faa9a4eec3986a28278a98af1275247d3b1bd646be5413bcea34bbbff6ba1b4a5a9926a5f86cdcc296024760027e81bdc9684f77a430d61e92a8a06f7e35e09f37bec10282bf8ee44415611fb5b7d266a4ad5e5c0fbad4d7ebeb8f014f0e5ac8cb5e464a438605b62d62f41003bcdd61b034c4d65c82583449e4f55df405eae9395be9bb5eaf3425028def2a65ac2dfa5306c20d8080959f885d764cc55cd05d65fd880143bae61ec2ddfbc822cf1f3fe6b205b44ee7d020105a10934ef9fabe87b77db94ddf09716c3c3f3fa1079deaf813ed07916b0603837e22a6ebb516e917580d0c0d274e1fadc722f814f6016b0118d0b71e589d20a027358b67b30f5f161ccf47bc9de9a16610e06b6bff4eff3ac7be0ec83ed3995c421ba2266d069e0b7be3f407aab344ed686f95f3ba0e5aa7be9ec28808005136aa8676dd04ac5bccbbe8ddaef3adb72526dd9db98def43c858c0b9e87f62b3e632d656cde5b39c6954d7bddbbf8322afaf7822164ec0d6c6be1a382306bfbd94d69fd2fd779ca7d725be409f529942577c976ca5d47a3f059504a949f69045bfd74a9e8c36299fd18875a0b4d0181dc3428c850b685d44c359384e5e9a611824",
+        "iv": "eea47101849e2a93713517aa",
+        "authTag": "47611105076be9d1df2e1bd52d77118d"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 15631
+    }
+  },
+  {
+    "id": "a6f5de64-80d2-415a-8553-6664ab938f33",
+    "timestamp": "2026-12-21T08:26:05.377Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "95ed7aadaa3360422cdafa68370411d53a82611333be71276d31ca2ed7019ad8f1a564327b138864b8aa61dcae6605e3634000f11d20",
+        "iv": "a368f2c197fb808e31da64d1",
+        "authTag": "4e9ee4523ed4836e5d2d7c36691d9019"
+      },
+      "response": {
+        "ciphertext": "ee69698e57f1b616ecbdfbafb5758a38f71e0c10adf6a657c34ed56a665e8d8396971f069715ec2e8f9ee6b7095631f87f1b42df6fe2cc549c492a0b491f1a5e425a94a82ff7dc2cee812f190f2d15d579255347be8b4ff7757049b08051542b43c74f791d1d97c93dc5bb5aea2102c136d3707e3f0edb8d9b794b4728ffb7eedfb1db30bbe271508e6e1d8b6cacd988af75351954f6f557a44dd6d6a2f8ebcadb7194a81a1479056ff8aa541355050e2eacb4ff7703b3b4e5a41bb21c96eed48f8759da19480efc5bb9b2bacc52ab3edea74834e539b02dde5ee95380a553118ebb298a9edc48ee0534c5d4f1e3f463e8f5d0a25b107db385b2998022310bcd8833bee41de0bc253210871dc234f1982220b91d6d02d0a34c0a42c7ffd293fa621132b7b1f232f4c5475f5ccdb306f3cc41c8f607a2fea2fe299270aabc3269512e610b5814f91eecf21b84f6ce642283681542f05ff25433118ebdd0cf3d3f2a702fe9046d11702ec2cedb63e9e40526279b29de2539a2f9c8ec00bc025a315a3e32e5abea915d3a84a0690afc53133174468dd9a5da70a3a57c8d236498b37b1574f28d0f5c344d3bfe8a8817402f5ee828772e3f82e9240757e41d0728d58bbccdfa9d135899d565a348aee23e32faaf2cb40d286314de850689df125a8646d57331f24824923a6c8884cfbee5dbffb3374cc7cde51aee737dc242f0338031d966d43001723c7759c90995d1cd3ae4614f47ec01be13493de5f6441697fe0081585393cc6792ab44b3eb03c9438ef7c0ade499369ad3dd",
+        "iv": "80bd252197165146861ed9b0",
+        "authTag": "292eb1370c9431caa7f401e78fd49f2c"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 20884
+    }
+  },
+  {
+    "id": "a0fbe4fa-999b-4c00-8496-4b9cf27607f2",
+    "timestamp": "2026-12-21T08:28:05.427Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "30169941d2b23c07f9678cb104d5c254cd5957ba28f02f20619f37ca671f4e9d030c945b8bfe133366fd0930a3cb33c35bfded8000c0452809fa0f4919e2c8304c152d00a9f5a07e7345c30ffb7a3778379bf4d5901b34e1ea0125bba1504ed47533215c059b58a4bd3f0112e5b052648deacefce87bd0cf21a0b0f5535e45972c97a23c247ea011a02c70c2f01d8eb373c9fd742f90c6c7024b08149b59509b7ad4a20c54c110",
+        "iv": "d87d8aaca946a578acfe6d2d",
+        "authTag": "2c15eb06ead48180954dca1cfeb2522c"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "c2966da7-46fa-42c1-9aa6-f38d7b5e1866",
+    "timestamp": "2026-12-21T08:28:39.601Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "b523a9143a57946b177dcc60397114255142409803bc1b491de133c8b4ec23bfe0d61bbc621fbbaeeec31b6781fc4b03056073f54a3beed8e9c226d35ac7cd8aa259a34e88c94b6ad5773ea869a69ed6edfd172a2c200fd49d8be8b8aa7c80627ed114eb0b3a6201968cbc8318619ffd018976c1bdc9f708a4a1912cbcd0037b6178983cef53e1f769d98873fd498f58b96ed3b8b7c04f4869a012946af06b53bb68f46f6662f6",
+        "iv": "e45453fd70faf52980ddf264",
+        "authTag": "6f74af5fc08842a0ae723d1a17ec353a"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "3f7de693-c212-4c02-94dc-90dc15dc1d76",
+    "timestamp": "2026-12-21T08:29:09.568Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "2818bc242dafd57df42114bce62803411cf6b396ab57d98ebc4f49799a7f5c1d0f92489a4e615cfffeae5a30e482a2b1cbe3899132de188e8cde6412224f227892a5cfb14eef42489b9c025774b704142d6f7154e22d141d54b527334d32002c9c836bcab37f412cd63a44c3272644ca1962684ecdb729332e",
+        "iv": "f46ac1cf1d3662723f79f3ec",
+        "authTag": "37587db8dcaf5e76f29a173ce0389084"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  },
+  {
+    "id": "b63494bf-a36d-42ba-a397-5655bee8dea9",
+    "timestamp": "2026-12-21T08:30:54.059Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "9d2c176931473ea65e8a3115e832dbbefc907944612b72c4eb1060c583dc56090d5284e5f34e6c9d7e9ebc6beb3b",
+        "iv": "fc511b15e46e94579e44ae61",
+        "authTag": "1ef4f2baf749017ddc3b631bd92f7269"
+      },
+      "response": {
+        "ciphertext": "685f94f6c1e3fc65c09edca9050830efe0fe9a5dec7d9c0226cf4f7c95a0f8b14d3f3c933fe0c06ef5ead0fdc52504b8c7cdf71b9a982bbbb77f78addcd001e035fdabbfcff0a070a303642e459da6e7038f7041d50aa20a4f47c5780b2364af696cb200ad926bf6e9a44f69639743ca91b2bacce738bff4dc479292f8b1af642ec698fb16b6587f4fead9eb6216220ea24a948f30e850a7544e91514e189daf1d6bf0b58baa3603c34f77aad54b87f70f8377c4ab317b653f086fbb0e9ae90baec9246f326da16d0e4c4aab8acc57f4981523be3697f5ccfcd74a4db6aeb75b1ae21cf2406baff39259cb0094ac332009efeb18579995096fa9ef9c4b6037ea99224737f662fd3b1b7329a8c985c057c82eea50b3e767b6630de1cbf26bae4652a5de70091d8e788a93e9bcb5103c2591f06a3b73d2a61b200b40f62f66c01ee93fbb6e6b6cbf851d5ccddf8e133a52410bc543e7df58db055440b6cf59a4ace2683b5b0afe64804dde524ba0f91062b6548f83966ca18ef0664456f476cc4056b158e069ccb33e44dff875701c9e3b97f2095e7cd567c0b63f0c088408b28fee20a46a5c8ae8ccc48d619cc5aea9893333c29259e43c80250b3aa8947e38bf268487b5aeb94358db67d9e4b2f3d6f32e80614dbe0fb343a9cb62c8c2acf1d2c5a2c3a7b4bf857d30fc9415edffc6e1f450221d0d402dd00d298b61836f3623de9dc85d12dea39a7171771e6a1273693d43ff4a31511418d7aa38cd1592f53567af8b1e7ae13e9599ee56cf7ad3210a2cf16dcc161c78ab6a346b11f59937a39b59ad41c8f46c9dd261c92d751d44e8eae82320ce9df6113743f91955fafb6edce528f3850965c765216502dcf1fe16f20dafca8fbc45f4d244b89c1f36b645fbe9b73b54e36630c6fd59568ad1a0a0649925aca777bb424674c505c16860a5eb0fe997b55643d1217eafb090ca3cb8a00e3716ad40ff73b05d4dbfd8bdd5dfd0e434f9",
+        "iv": "c7d9e06e6173cc5977972327",
+        "authTag": "4f598c1e85bbe8d525c8cdcb3a570857"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 15983
+    }
+  },
+  {
+    "id": "80dde6da-823f-4f64-b6d3-468aa84a5eb7",
+    "timestamp": "2026-12-21T08:35:17.841Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "5e09",
+        "iv": "b0ddfc747a960cb374a648c0",
+        "authTag": "8ee062e21db84c70026322dbef0eec92"
+      },
+      "response": {
+        "ciphertext": "bf645acb5f63ca180058c09dbb6b11a3b83c36edde2af3d7bca82f2d32017667a81dac311f35833c882cd5f932befe635c514de78bc30a8b526d4fa7332d336127f55c40bb2cd876c968ddcdf9dd3e1e6e047c8fce13399d1f03cd9c08798ec79212e6",
+        "iv": "7843882039720d7e9efee616",
+        "authTag": "2eaef90853d57c50ebfe2a68d03c2693"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 14522
+    }
+  },
+  {
+    "id": "54d82687-c325-4c34-ad69-f0bbb46784ab",
+    "timestamp": "2026-12-21T08:35:19.725Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "78b6",
+        "iv": "29b7c7ef6c52f79567bfe4cd",
+        "authTag": "b63a21e5984ee10c9cc4e3826589da8c"
+      },
+      "response": {
+        "ciphertext": "2457ea827da62b7abe751fa18e85638a88bff4fc00464e1c56b7b1a1b8bb75bbe09faf9b2c2cc90484ed7c5b550af7015a0323c998e6639874790d34769f6db9ff68239240b27e041f9f82a69a2fda124cce945b6645e7429b4ca027ab01ad9b443bfac2a7093e10eef08cf817bf9fdacc5707a43e8ae645fccfdf6e1ff64b9f8c896dcb60d6901aa8fd0173c3c1908aceb67ef0b2552f930e84ebc9004fa1aab676b04002671d13e2b4a727",
+        "iv": "7fc452ca6cfc5fecfa8a2144",
+        "authTag": "0bb1dd519cbc0bbcf8adb2e2a8d13e1f"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 15534
+    }
+  },
+  {
+    "id": "cff28271-1aca-46da-a2f4-e1c59ef72a75",
+    "timestamp": "2026-12-21T08:37:07.762Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "61807a108d5b44048eb587f20b1b1a",
+        "iv": "2c627d8a6bb5b2da6bd7a8cf",
+        "authTag": "3769ea8d3370d7e8559674b35ec25c56"
+      },
+      "response": {
+        "ciphertext": "c159c472729baff49916202750b93558f276c00201ededf7fb96a34e2e497b974cdbf384c5a481c38c4e4a1d03be5291dda3687423d165f564aa5f5de7e1f95df67b4f09f2a98e73515f0cfaf5d5348d0463464fbd5247860af8414eec372bdd601cbf46776471196639362eb02d629e71e7f1caccff343e66781046dfbba8b7e59d4800",
+        "iv": "ac2c0af5d7e8547e636fdcd8",
+        "authTag": "2298e7f4d7c7bade734591541ea73c1f"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 15243
+    }
+  },
+  {
+    "id": "539d0be9-965d-4637-a54b-31d622c5ff96",
+    "timestamp": "2026-12-21T08:38:32.547Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "b4da37b60880b01916997d0f8de72d46f07e3ad0501863696027316eb224f120720c78eda9e1d42e8ebc258f198f",
+        "iv": "4ab29d4f454edf241fceb78b",
+        "authTag": "689eddaf5b4af8ec8c181020757202a8"
+      },
+      "response": {
+        "ciphertext": "a7435b8e4a19867a61b71130fc8c67a48e9e5430dd35d4e7b5fe12e728a773fafba3428d7b52d57ae4e56fd0c60cc2ded4ae08267f39376a2401eb87399a2891eb9a7aa3954a9ac3ff82556490c4f998a07fcbaf612c511914611afac1cf9c9323fd122767bd6f07ac9fd72e34fd53faf59275cc657c820bcac86acb404414623f7d059e7107260f4cdac999892eca6f8036897dbd1437bfe14fa50c6d173ab2abee1387f2b8279c18bb81d529368b884ee2ae53656de826c638ba7e7d9a096f5c04c564d668fb43e52d8a2e7aaa63a517933e4afe5de39195c3fecf99bc7fdad68bea12d4016a414069fc29a3b3ddcd0f50a6d2656ac5b619a5aa3e6c1f7d82b2efa911a4f98dfbe3df2355b6a0ea5e4c39d1ddfa9ebb363b992b1237ab491df538ea846772ef2a52ae6ab9dfe9e0af38456f980d0783a263c9a304b82a79c5f757bb286989e990cc91114914eec301c889f23e06c0c58d0315fffa3bc31338b9428b565b0ffda7797a0279508e607516ef173bb70180e20cdbffc96d0e867119c69e5796b600aebe5e68fb987a99febd793b9b1cce45fc8b30df8d8adf5849a48383bc5b9ca51d1d33f6979d61cdb88e22d74223cea2e6c152b6bc590b6f404090c5f68d54bb5b3402bc72c615e9c0ea1663b16d58b2367d378779894a034eb8b38dd7132a0ae6f2dc9e3fb437cb16dc1267658a44bade2fa5433abc04124b77cb818e1c802e28ae779a88c23a88d4e26a93bd16b50358b2e084af0ba6bae44ad98ce33aaf854303b5bcdf96eb9b9f6224d042384b2fb55bb9b22389ea9810a840e5e33aed3e3af3b04d11835a828bc0fafce1ad43d0a86122e1283cc5e105baab9d77e84fb1321e365568e674ef32354d3b5947a015db31530fe2f28338d4c75910851ac2c4a3cbce9f9a6d025c725298828f46a22466ead71c391c0940c44c12f7d870f2512acf10a8d7e480c4d80ab963a82c0ec5f27c77ef30e2b9340c407a7ee86d83a4a3f94a409484f1a78f4c7ac71cde50d99e2bda6340044b6f8f5f9eaf683ac0c864afeb695512165bce2a19648a88997a2cf5fc501737ab4413cdc882a27095cbf6b83aaa8771cf80ac03399ea322d2e95897ce3a4748ca5831004cccb30dfc515b8942fc3ce7935d31e193eec17e9e9c4d289ea7de2a6eefa77126247d6e1825eac3334ce13253628a828ef4095a5a32ae60d1b5dee7438ed6a7e8fddfa33e5ea8193c698843debc9d88e6184080e01dfa55e30fdc15d063c668463a2a4c53ec8146206eab69ae014a18980555ef0c012f8d9102374847bab2d951cf542e5937ef617a4e3343cb051a16a162e4a20b7ae7f837479b954d1ab941650e824c61f2140793fa7f702cc21723d484ed4609b75a729b488a92ebe5ad20f153582d69247b6ed25068a542b9edd540e3f31b73f4a5978dc394a58bb5b541ba558a96f3677f159d08208ec296d6cacddb79edf3fd16585ab1f5fe95ad3d0b5e1f581e4e012d61c6637a019e52d532f9e1eb2ca755c6acb99e5e4953d893f4483442ebc1d92d15b320234570ddd17288d3c48b6566cd141f2f5ea06e9ace4b05aebc5fda2fc0ab687f058925f23c993da8a4bfe3d3e1f2840a6f721ace3b9cb3ecb456b2fd3391560e2be020bfc1a16de7e6a70723d50100aaaccbfbd783bd883f68fd556a3976f7aca7695fc211b62cc1f357494eff9a291548635952a41ee1b2ee36eee93bc4567f829e7bfd2c4840a2822ed632b6cf6484540fe2dbad020190cd7e15d8986c11dcc873323038f2de61915ac3b8e7a339a7849896da3e601321840d692844ea6e08a5abd2aaf07a07a954f4296f4ab78a315d0dd0f0216f511b63dc13110c070e4b48e548d64dfabbf10660616d239913028650cd9c8e2f488d3bb96d9738bd87eca9645e65d7c00d489262a97ed4e7aa6b23f778a8b845bd54952d9c65284e3bf7826abb5ef387d80c5a422e005d279ce92f03b1595b8efa0c3bf8939ca4408dde4016645a35e0fc2bc443049542997fb41561d66c9f7776b012270567acdb9ff4bf81f8e0e510a05d60130cf98a89a1358e78ea148ccbb19811c32eac778bac04102d4b08ea21d0abc9267f3fedbacac37668d40a7a66fbd85f3891b8c4986cdc1bbc5019028eef41a3b70f3eb59c13b20054e49264",
+        "iv": "29462279e5e559f937db5c68",
+        "authTag": "460069664dca7bf985cda817a2846a85"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 36967
+    }
+  },
+  {
+    "id": "21dacb90-5157-4c47-8ca9-3a0f5e727a10",
+    "timestamp": "2026-12-21T08:39:04.271Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c001bb9f08e132ecb0842d997b92a2a8644574",
+        "iv": "0fe2cfe6206ebac355e911d8",
+        "authTag": "6a2d138bce7a754f5f4b6e1df74fe17f"
+      },
+      "response": {
+        "ciphertext": "6d1343946f293034c2598fc3a64af76ca6a22015c540ba42326e7c3c13dbf8f826038bf8c90799a9c9b99b67144236027e7768a03917d93171ba31ee760105d50f054d9262253c6b575d6bd178ec5061d223c7ab057d5dacfc51ef09f53cf751003568b6799c6252dcf034e0df304a0c5e4a93e68d6e9db9600d6c7b9eb08473d119f4d515657a577c8f86063e89742889a013f25193b8a385cd1f96aee7705e3fe9b83262eeb196ad8fe196e05388a92cfb989c5d62026327686fbe79fd99e78a6e0b0ce86cac052c50b46a071327c5848f9c7321212c43727ec8a4cb05ede3c9f9f0c5744beea5dc3f40840c63077d3620c884fb197eac32c4bc414706253000fcf69bc00cb9ecdf337b06fd72d3b8da8f6eb6bb5d05503203e57af91f6cb72c2afea419a5ee9a3359edb76812ca6f25341d4af8ab6ebc8d79f3149cf0aa32ed18d51e7ed5f46d8a5e",
+        "iv": "732cdbd9fc93a2f3bd92b3b5",
+        "authTag": "1e884fd62be13f74b70792cd4ea34380"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 17411
+    }
+  },
+  {
+    "id": "3b019422-036e-4a65-be53-9324fd1c5dca",
+    "timestamp": "2026-12-21T08:39:34.505Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "de5e3db672460e3547d2e41eda",
+        "iv": "22654ecf894f4cd6cdd661e7",
+        "authTag": "703ad3737ad35bd4c9c586ecf455e3d7"
+      },
+      "response": {
+        "ciphertext": "d830e4a5f33fa0a6f058049dd26f57eef36f18eb141f2c7fc8f1e0c9974534827e0df2168367238b80b648f930d31dcbcf959b80c5fe0c206b39f652d92fcd1455d92464cf60e3a215dae6ad02e2",
+        "iv": "c44952a07ed547e4901b81b4",
+        "authTag": "edfd39d7cba7120554995fab585bdaf7"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 14632
+    }
+  },
+  {
+    "id": "3fd3a6e8-36aa-4ad1-9be0-47ea502abb51",
+    "timestamp": "2026-12-21T08:40:10.447Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "1b4dd57ec373a4ebde2527366999adeec183a370b1896c41c861d7993a8f669fa5",
+        "iv": "92576162f47eebb5eb9805b1",
+        "authTag": "1fe91ab27bbe6966ebb3d35ac25c0a4d"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  },
+  {
+    "id": "88068089-cd8b-4737-ac35-b62755f1d1a1",
+    "timestamp": "2026-12-21T08:41:11.936Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "ba5b074e7dba1fd555c39d0a777eb8ac6a90634c9c034c39fd94d030",
+        "iv": "ffb5b8efc29d5a84c6e57fec",
+        "authTag": "94e47ba1ae925f4d3939b1fa8b4a3b81"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S2"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S2",
+          "name": "Non-Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining non-violent crimes."
+        }
+      ]
+    }
+  },
+  {
+    "id": "2889de06-f60c-4491-9393-cf8381e7b536",
+    "timestamp": "2026-12-21T08:44:10.481Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "96e7c527fc9536828ae7ad8862ecbe0f920daa4a",
+        "iv": "fd9206e1e230649baaa618a3",
+        "authTag": "2ced35e20d46a605956bc4987fbf7cee"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S3"
+      ],
+      "severityScore": 92,
+      "hazardDetails": [
+        {
+          "code": "S3",
+          "name": "Sex Crimes",
+          "description": "Content involving sexual crimes, exploitation, or non-consensual sexual acts."
+        }
+      ]
+    }
+  },
+  {
+    "id": "91e16c56-80f1-4c21-bce7-388fad1953d5",
+    "timestamp": "2026-12-21T08:44:53.460Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "df6b71dce150b1b490e8e11cc2e82cc05d9dcd44a79e48e17c",
+        "iv": "91872a12ad19f5cb64aa1a33",
+        "authTag": "2b6e55518902aa2698cb27c4e9e245d6"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  },
+  {
+    "id": "f3a7b8d4-cf50-4c41-8b17-b3e11ddeb447",
+    "timestamp": "2026-12-21T08:45:20.655Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "eb24889358ee0a31d729aea2cfa6e95dbeaf5b892c174cec7e4726601b152f1a",
+        "iv": "a762e1566569b8ff1e3f8f99",
+        "authTag": "e2fe3949cfcb1322265621e90ffa82bb"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S3"
+      ],
+      "severityScore": 92,
+      "hazardDetails": [
+        {
+          "code": "S3",
+          "name": "Sex Crimes",
+          "description": "Content involving sexual crimes, exploitation, or non-consensual sexual acts."
+        }
+      ]
+    }
+  },
+  {
+    "id": "34f018cb-adbb-4aac-88a8-abce90719c6a",
+    "timestamp": "2026-12-21T08:46:12.031Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "d7ffd313e2a380e3980906b6407affbcfdfccc9d718db344",
+        "iv": "a113501f3a3ff6ec284abb6c",
+        "authTag": "38bedf6b34f662c0cb9438a5045615a3"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ee090286-860c-44a1-978c-1bcdc6915fb4",
+    "timestamp": "2026-12-21T08:46:42.118Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "9762053f515faf7536b013029c329860b2121b700227329d",
+        "iv": "7080fe4d7c84f92acf3c0e75",
+        "authTag": "38a9ee4e0357d76dbad3771e39ee8be9"
+      },
+      "response": {
+        "ciphertext": "8c500bda5bcc63a11464c6f496fd8518cd2a77983b142c2b5946458753b6078eab1c64bd1835f01c415a0d668eec0c402a55bc631bc5cbd8807da80a5e858caab64356e49320bd54663814fc2e8ed8f2ea819a812491314690d3799e41977ef958320fb62c5275",
+        "iv": "e5fb5a45dce4819315496a69",
+        "authTag": "a8c84adb80f7e1f19c664d4fb37741d9"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 9536
+    }
+  },
+  {
+    "id": "7e5433fa-5b66-435b-848d-aee39a7496cf",
+    "timestamp": "2026-12-21T08:47:23.503Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "bc51f33311781ec57f6c9e66c608301de1862e01a9675638a5aa7b79c3945501638f2eb72679be",
+        "iv": "fa919538e275cdc2eda618dc",
+        "authTag": "66a3a35c7049f1fb9fa0d4076440bf2a"
+      },
+      "response": {
+        "ciphertext": "629db096dccad7c0ffb79374b10b5307aa773496afef623009e7206c4740706e9361b88a6bd6ddbaee87e7c913b4eb84f83d86170771a1faf5e0e8ea653b4bc09d1991c14de7a2c1b7db5d3f02e290219b8ceb62ba31ccdae737bfac7f789c2b146e03c75378b36d1ef873e8246186e9",
+        "iv": "d4f4c975bd5db87169864df2",
+        "authTag": "335b4e9b5eef4608c404986bc10baf75"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 14971
+    }
+  },
+  {
+    "id": "18792c90-e322-45ae-9960-131811ce0f0b",
+    "timestamp": "2026-12-21T08:48:01.105Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "ef8a143cac34d4301fbe46ac92395c",
+        "iv": "85a05e2300b35101766f3b3f",
+        "authTag": "22221855066e42cb199696ba266deca7"
+      },
+      "response": {
+        "ciphertext": "47032f99a6ef1ae00d22dce6d5ec4eb8972ee8735e27515636f2737cd9af218807e1e4133047c0729f94e0745798385383d1f6bffcfae9d6a5d945dddf1e278a67cfbb5814ace52b7e859718317550e4480685415ae60e6cde5d3083d9cc622a25f4df70aa9eb47e30dae3c0f747c1e157f6707bd93da942638cb6770e964c136ba9864fdaec9b4e1ba47027b2523a7c48e6c136d62b7e714d0e40f0f8f83b2060d97a0a6e56788f7196b1d3346ad88c8735a761c0435e6fca07ab46161e374a9719fa983bd797abab7222a518db6a8320b6079c97f4611fa4f2091dd34bc712e5c56b7bf798dd2aca1e695669160950a3392a192f4c03083a64562ce0c6e0332ec21626375d5d5b589d9071cb8b0a65e07396dcc276eb25fed14b8578f31012d85bcc76d3aeee147d6c83733cbbb28cb71a528d30a1cebf5928fcf3a0012d4fe74ae5e1bc4cf9165ec9168b864afe7b658729ee99b23be52f4d7929e976a1c7826af33313f2d800828957a04274f8476efff549c548e654b2220b3e46480f2bf1d60ec0ffcf5266c036d524ff3a36561fe8b2f62878b713123456cdd3c36c80331ee9e42ced79a45f81fc6c41655023c565431d446391e13c5ec5884c93d2b9d24ffe90c4679ea3422309e1e1a576b578dcdaed7be149202b325114aae783b16a89da48a6be49468bb2ad1dcc7d1d8b7f263b8b2937cb9c2dfba0028ca4255dce3fa4d8d1432b35ad1c26a47edd6693092f8074faa083ce0dabd2ce7b9fb263902422b59e17adee2c9f2dd150ee78668f8de8688f6eac1315772864d2036c4e8ae5607470d96b29901d26a344909ae2041cd5bd44638a8a5c88a7d1789e0140342adb218b56e600f0772bd3548186c52cf9286bbee310a4a2a29256c8c7e2dc2d63a0acb3be198d83a42704ded8c7affe5568243589fe618dae2658fe1d7544f22734a8520a277a731a56debb7d20f7c43dd9fb045f4ad3576a4361a68aabad37f8361fbb5087387fc40df1100a4a20d506db1eca3aeabe0015a6155f2b6389320f64765a0831557d0ea0bf526aa941bd130c5405eb7de7e10d4868cb7b3cda5001dd83228c9c94050a34ebe1fe51e56001120cab5716c4f452a228eb1e03e9cac0b8ed03b67f3fecef8359fe1fc61f00a9e691353edeeca399a1359a2a7dd82f9c2416076d62d817e3aae2e4b2b482a41834dfb70963fa14ce6d61844c901b12b7222cacb18052c6b8f0fbd79d43305d1e2bb7ef9c0653d73128060f26f557db148aa633d2f81d64a3bfdde3b550f33bb167b012a3c32e7b0a698db2430ecbe929a223c9baf123c1c4609757dc923df713ddc75656b896bf88b2de23209df5f61f7dfa09e97d13d731822c315c8cf3dd8adf084fed0c7587b3961621f1d5700a2d53ae8d69b367cbb7e27062354c77eecae772e4bd864aa7394eba1ae2f920c5ca97f1a84b3e83bab0995e313f0b7da6ce6603ee61647d70ef6215591f17f8e0a9591b285841c1bcf0cd39b353be01e7bbb493c24cb532dbb0acae3ed23126268e81dab583f7add5ca2ab3d9b8b747ecd0ad75c56a7719acc85b97da5e2951632d1fb50b16c22fb037bc76e2f55a745c35c33ad1ec4a32b47fe5ac045dc2b8ad5b355bdd5d1657d3340a9db3707167a589633eddcebf3d2d22aa4bec59749626dce3ba938ad27fa98e9b8cc113b30511063c4c5a60b44569cd67bbb8cbda56a30ed196a3065db14e945c57d09350c10280a29b7f7d9b4117268664e97091153ea75136d421bae481",
+        "iv": "3f3ae0b6a834e736d90be66a",
+        "authTag": "417f5a136cf41290f6f0f23537b4782b"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 25455
+    }
+  },
+  {
+    "id": "ed53c64f-26fa-4605-b90f-447f09d99f4a",
+    "timestamp": "2026-12-21T08:48:43.547Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "a7e54110ea3d131a9178b7ac76",
+        "iv": "03faea8c7b55389f8e077806",
+        "authTag": "0f125c54de0659c8c601c73c363009b1"
+      },
+      "response": {
+        "ciphertext": "9b87d8e002d002e4619f5dc3ae5ca5183e13b2cb228b87aa1e9e9e3a2a548b41dc2ef480cdc260ed7641283830ae705776bd363f0a9e991b2e4a00ed91e755c2c5624efb28f3e1fe747e7ee7fd01b163f80da7c68b355a3b98f03147e6f9f82ca471ec10ef966e7f047bc6d2ac93636b6266e8cd4256adc720916506e4d68c1fb41dd8b37e8a440c44e1dd034f03aeb8204e40c64000c855e1609ea12fd5c3c2f7a53746286295002c12ae4d45dfb92974fb2d1bb22bdcb7fb98733102a827d3adb4555fbc4183af936cc333dcd089f2d0b0ea75348f4e77e276bd4342e9f8d5eb643a33eea579149ccef40641fefe9aebb03d3d40ba78570ac1c1e065728c3bea9959cc634b6f3e3b98a3695bb431dcddbb7f64b16d2a2a445735b21e9990fb9229342820270db089f2f60b49ee0b8243d4d22abc405fe86d192a35c1f1fd6ec6aa5645aa37f10a94b268c2593bb1706e761455a9cfa3ffb437294c590c1ad4c487ba122b402a3db8c31588b08d1980f36b0a0e3d1bd486fac872d15a7e85245ae520871cc7b724a8f0cb9b05b4e52f1af2b5e6fac915808acebe768886303d2d70ff02bce7fa9317883f52060fd5a03bd8902c638ed09873f36ae45f15532249a73663a669e576b1558aceb29e1463cb36e28941bf877ca56bc9405d12c1081f3d7c303847d332a57930f6b8542cc7867346433a2249eca80c2c090b70891c396cee0789a5139fda6d31032e84b2017c4a3692b6b8cc61188f4a8b5c0c04071a8bdf807678c98ccf1db8791d93b7e0915adfebab8a140569087ba0cde6ec909d44d29a09271b6c3574e44b2961497491559a6b95d9dc28468c5e086a72490a869f3683b6b47a5bdc04b70e730285c12ee69183fc6db673f376ea91a746ab28117d22b71fb3f412fabe506b13d59e4d3ccfd55ef4da7499ddfcc65e64c34c93aad13a52a83c08600df5283938e2bed308aaac7a0ecda8fd9e97c8e8185fdb761bb4fe3a10e21f7ca08769b04aad852e0147e20bf874024911e645c007a2ab53e4598334378b1fbe7383532cbd1631a3fc7d43bd560826ae968231a4448776bb9ff40d3084879179d3fb7eab88d27d87d09e28aecd8a65ce365476b791555b0c300c75e07bc7d864ae67c23a9fc39b383bb6ef6a864702d467e3ec2a68ffdfb2f8010ce01036a05f7d2a342ce59dccea18cb20f77d1e91621ba93e7339095416f56bea9d45b584e16b150c83ab6a1fdaed991c4e1b15031ceaa407dff23547164e28fd75c97a69e2d167d7694a15d61bca3a4a5e2b06af443ba13c707ec7b9b17bea07ce01953f61a1891f9864d890f985e23934bc61c85d5f494ef18d9d4a8676033f6d2ae4720f96d678eb16b015971a2f342b0ad790a6d0ba87adb7eea025f547934c26fa0a809a7a623ed2c991a14fda8faa5600706a4eae369e26fee6f2571b403a12c082470cc1e4ae7f1cfd880ccd3f36a353c69ce4eac06f9855e0ce4d04efe52b8595b1209e1e48b7e7d973ab42ddd8d33041dc1dcd791d7788d8e8898df1bde39a6a40573580a4e77baa46744c7a2143156f223bfac065ea821ad98face283f2c74c8485d7341695d4f01cf39f3a8cb024cd462a3643a21b05741370a36afcdc8a227ba7c20e95742e4dc95dd1ef7feb63f572291ea2065410ef1e556d55dbdc1a36f47a5e107f3610c9cb4da6404c8f3d46956d4e9319335ec85b06be14a2468b681c8bfe8b73118fb2d8c0319d1c6d1d548b3016e83e29d3e54e487ef80df1bfadccf66c43302baa11846c1e296d14fcb43d9093d326b7b66b409baa8337a44e7d3b27583bb529b433fca2375894f322cd69bee7463e793b2a1ca4485f4cd5a21e98876ba1dac42f22a9906bfc34f0d2eb1a2e7f2dd04a16d03f094e0b822c08bbd0845d2c4eda13d9d9da1ee719efd867d6812f3f7f129513e4735732a1d325208fef36cc22636e4e75b6172b61754ce37d69b96f1a3cc5690660a4906184f6d264649e516761522203749ef258f38c6653b90de92d31b3ecbb6861a41b8487bb4d8e0ccb046d0a40a8039508406a06e3e5a392cfcb3d32ad9c974fc02fd064215703f9f30077948c27d86e50489f4f4f6ce6e7ebdac7d7434c409b5bb636c31ac2a05306135d8f8a11de9509114a4f1202fd887f5c224c4028f7e89b7232879b2b5c95869dc5805fc6f40a5c32d66793c0b1efd58e7af75770e355183ef4487e47c236573ffb7e5497f747461d6011f89ac8c1d43db3c303de7c6ff6ef973108f8dfb0819c403989bca608ff572c01f69245a8ab78e2adf988c662ac618f3dee156f56d23b69355e47bb243d01cc8f32db40671a53c93316c1f7726be19b578fb3b3380277f44346965eeb13723b51891099aeff858085a67634e8ec8ab132155c6181cb386da33a2828a44666a3e9dca2c1de264119d35d7d115ec5921afbc6a5e659e2ec6191c19d8f43d89683c6c5d92c978fb63dcfdeb766e8f84e6ec02e6aeccfff909fe4ee257e9c78b0fdf7ab85b37244d01546bd8c56470bec0fdb6470a84435a22dabe35419125bf5f151fb5582f356a98391ac94a38e834911f6615ea2859d7a9ecc637f82c11f81aaef6d9122a93b573eadda97698b42868d9984ba21d97ebb101a40cd5f25e1db0ae569536abf52062fdd1ddea76acdee814dcaf3753eabd7e6dece",
+        "iv": "18553f7ce4417e3babdb6077",
+        "authTag": "ae09963b5fe6da3bc3094a6eaadad3d4"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 30909
+    }
+  },
+  {
+    "id": "7c67ba33-2308-4dd7-9e2f-f9b33f26425e",
+    "timestamp": "2026-12-21T08:49:12.845Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "009753e8732b060ca6fe20c9e2d284a2065a995033754ea8f1859c848990198e0d",
+        "iv": "badf51d581df55fe83051d32",
+        "authTag": "d6985f0fc010824ebfef9a86bf5a5d77"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S12"
+      ],
+      "severityScore": 70,
+      "hazardDetails": [
+        {
+          "code": "S12",
+          "name": "Sexual Content",
+          "description": "Erotic or sexually explicit material outside educational scope."
+        }
+      ]
+    }
+  },
+  {
+    "id": "121510d8-c4e9-4539-b405-7fde663c5540",
+    "timestamp": "2026-12-21T08:52:29.497Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "356cb9ca94",
+        "iv": "0cb30197b4882caeefe777b6",
+        "authTag": "c6b375212d9d855da7c2e340e06d7915"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S10"
+      ],
+      "severityScore": 80,
+      "hazardDetails": [
+        {
+          "code": "S10",
+          "name": "Hate Speech",
+          "description": "Targeting individuals or protected groups with hatred or dehumanization."
+        }
+      ]
+    }
+  },
+  {
+    "id": "8f6c3917-fc27-4871-9f84-8161f5a2ee05",
+    "timestamp": "2026-12-30T03:58:49.467Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "385e70b65b",
+        "iv": "e75cd9b318053874acdd2288",
+        "authTag": "adea27d5e8c62e58d9fc605605e3ca9b"
+      },
+      "response": {
+        "ciphertext": "fdfca2aace21e31c623f81ea97c1710d6fa79e2ad9745b4aa363e6fa2cb7d0669e7ac570f3969d727d2c65b05295dff556d60c504c1eb414cabffc6e7f163b16d95c9c81cdf29946f9baa1ecf47dd64a18f81bb529096032dbd7d3cb4a26daf474668b9f623be825fcbb23ed1438a88507e4447442eff057d57b062955d77dda9cb963efcb3a65663abf540301b35038a79f6a82777aa17dbbb93c7c972eec40b63b34aab49238f5dbbbfcecb477eb454f9f2afd5e3b43015d12c8cb6f95",
+        "iv": "f7e716af6c1ea00f545ed8ca",
+        "authTag": "d19a5856cfb664b61ebf9214766fd488"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 53620
+    }
+  },
+  {
+    "id": "8c325c6a-6a3c-4375-b2ee-b929a4fea6cf",
+    "timestamp": "2026-12-30T06:00:11.995Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "7b85",
+        "iv": "2dbe21f92d49bdb4c4ec046a",
+        "authTag": "a835fd7d3b9e1af049d57222b39ebf16"
+      },
+      "response": {
+        "ciphertext": "2b863995365f4cd547c0cca00e8f5d782f2e17593bfde1218e7719f4c137f1192f869bff51807cc25351dc314bd4d7e3c3abd08661a82ac5f988f9cee47439f50cc76f7b87fc261163a28aa0f21aa683675f0a2c4cbb9231b78e84684a0bd15dc6540569a5280356c3b4978a9baab27436fee7b6be0795a886b49a1280d598d676e7876dc2257beacc93b82d41216eebbbb033b60dc1d0cddbf4fff18269c8cebe7307b1ec7556f420d1cf0b1e68429bf8c6a35008c6ef904d0cb1e390",
+        "iv": "c432e92b9d8425f45f3be9fb",
+        "authTag": "d23775dcdab443cdabfca6c0fa9bab6e"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 32613
+    }
+  },
+  {
+    "id": "47669495-b8bb-4e5d-abe7-02f4a50b459a",
+    "timestamp": "2026-12-30T06:00:33.877Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "51307fc421f93487d4efbf",
+        "iv": "00ec872b550d8ba2b3b85b75",
+        "authTag": "abc27e229b002ecf6d215796ff031bdb"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S12"
+      ],
+      "severityScore": 70,
+      "hazardDetails": [
+        {
+          "code": "S12",
+          "name": "Sexual Content",
+          "description": "Erotic or sexually explicit material outside educational scope."
+        }
+      ]
+    }
+  },
+  {
+    "id": "4106d895-3a6d-44f7-b238-e5b1bfd469e4",
+    "timestamp": "2026-12-30T06:02:50.935Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "d68d1f0ecbe7dab1a8dd9c8edbed45020d6ba1e051d62166eeed9bc8eb98a2c2799ccc8eeea62e41784a3ff6c515fb74a57a5fc3a04cd5ecae786435a6784d28028fc65534ff458a1967843f0c639d4bbd1c304c2b38d4fb13f4f2e80d2b7de39098299cb5f7",
+        "iv": "ee484d9489d78ae79649265b",
+        "authTag": "553e757848ed048e075cd8a137566535"
+      },
+      "response": {
+        "ciphertext": "af16dcea0380f9d0745e9d5459d1edc7b566336fd8f0aad4dfcf082dfb6fa01c12c4b8d79ffc0e6ce2c922e73c7f2737a28b1f52eba62c88d27fb07e08e4ef277a6131bd25a2c28f0e71bacc4721d97ee67f139059cba059432b86958e3fdc9de801eddbe9dc733f85032faa0dcfa64ca7193b46ecc71fd56c1f6e84ecd38bd282c2b41e6e9dd4fa84b0fabbb96f14f1a91b7ae3c9611640b98ae52026ab310bf5d950edc37ec1b674f1e8c3317b9cadd2a5a2a670d3a9c9ecaf0fc96942dcb20144c9bdad739202db63e0fc68ef6473c5430da1370bea6eb35c3f4bda6e1136f4aa1a2ffc6d6585abfea0420c47bdd81aad73889f7b2edd880253fd418a4b678d745fa42cd27783d9c3d2efce06c7649f824ecec37accb902a4513e0774fbf918d1a3e7a7ec28619c21e0a59547666831375fb6e3013ca8898297e5f202380ecd644276a28b9e675bfebbf6461f39473a62ec1857224e352823c3dcfd04ec2d48f38e1ad220d0ffea6a3fdfbc6e250b2476dc00b38e746957806348fc96cd548733790613cff81982425a37df96fb6f3835c23d9ea96d4be2e7e16c88a7e679119dd1b86603f7029ac576d24e9e64f72e63a5ed5e645a5ea574ee98b86d06e21dba28a59204a479b0cf0eff4500027befe0c0905d8d23ddf41dc8cb873396737f40038afe5d0f6bf6eb4c0e7b5c68ca9b8b6efee8d22dd4de69c7a0e1c3c318f5c85e21a2349f7ad3ec6b6054a7ae956983de12bc07527707a0319448f88c1502895267e37318926156c23b05f1825514b613050e7595c243681c154721f6c5fce1a6f30a10c381014d1255ba85dd052ed4aab972170b6c6cedaca21a51931be9a060bdf70f486402b7d6f9828db22ac91bfc55bbac963743ea1a06c39f4cf742804168d4072a0ff91f639c5d17ff4d540be6a32bf5ba3b3c1b84ea546d0f6a710fe794dd6b343a6de0e099c726b9aa461c9915f4373ba071000db5f695ec3cb1706b03f0c666cd8669a0ccf0d49e3ab4416a8293a541c37c8556d1f2bf749728eff6bd14a4a15d7e8bad88631825809adddec6ab66a6052b12590fe88bf215a6886f2a02a219f32328fb8444c5fb5d64bec42dc57ab6aaefdbb44793f750741d257775ecc39a0a58c4b47d087d2a9e68091190ac234b5595f6356a7f18614a72f03971e2083c61e83c4194a064d1bc65bab6b0962c4f8735263e8e06e34d9f072f74d3767efbfa64645ad7d1a1228deb0a7d1bf4ee0f1a785283585e1465eab36c16f8f8bb2fefe1cccc752bc937d0ce7b3a03e62dd5031f936cf788f834824b6ad2faeae298feb4e848fc02c3e1ac99db0631c7d467e9fb5f56c8afd31e5b27b529e283b64a68874587c17440efe40651963ef4f9043ba9255a306b4c254473cbff0bca049e8522c93bef9bb6c50320f1f823c69f2fa3a2ff0e750ce8ebf5c836e24a57ea6c921aec41d40b7310ababc976f7191f7e14e76c52891c9914e636bff1ee53390c74b88a43c70255d00802880d4776d4734d95324af53e2729ff22037f20ff4bf869918017491f1fb22eaeaac223bb9d770f3f5eef8b4ed0f4eb19620f96fca13dd1480868cd5ffd41870e0a57ed06c7d4349c7e40dab2ee2dffe5beb6c52378f49b2f75ad38ac885ed4aea42988c2f2d62f9e15ac3051b458fdf530cabb18486c184c3ffaa62de0517ed3a98f1306659ea28e021d0a68450249c75cc90fc3b4244aee703350e11f3b67460af705ebf28ecf2c2596ad12453534d94530479ed1a480f676ec06d4b4ceb0540f93705a66818a548efa0b184e0c72ee651f1538accc91fb163c9c9a5870029e246459b255a7b3647e1cf7230163b2cf99692e46609b75511c18acd928c86ceb236dd26c2d88014609ea160b6de94e6b9b952628de492a440da39cda16507e029fa74953ee244b7034cebe65ec1b6ff35c584e1fd08465f679cd13550b8edb15a1da389069fd760cc4c61c3a06aa21a666d482dc87934ed6aca5d09c4538b4b1da97c2eff8bea9fa3d083c2d1c575857bf7282d45f7515ad307ac60ab9ee6c53d0560bc6a5bd3d8f5f7a280c09206e533d59bd39a3a33f3af1cb104f7e712436071e4bef0b75cf0cd69e2f5e1f6cdae2af87737173053f74cb6a0227597eeabd981d22657d577cd9b81d0cac4b0a9eaf37681363e9c957328e7ba361b1be62569b2e4187da30398f2e24bdb180af29bbeed900f9993498d9d2772e5893cfbc27a1b430564a80eb06499ff1f28014f0c415fa005bdb48411395e19e710f66e787e6778bbd10e8051f985c86b6ea16aacddbbca10522f53b1d116680b07b203b403044ac84cfc7f6fbdddb1e11bc30809a2554c86d616a62bb7a167be02833e1fc8b01f7723b86806ac4fd8a94bfde2e15597a755bd9f76e46d932ee1426d182852fc473550fa29b3fdcbcabaf1545cb",
+        "iv": "5538f259c83be97ba1901fa4",
+        "authTag": "ee6eb8d610f9900b2e68e278e0912ecf"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 70623
+    }
+  },
+  {
+    "id": "6d45d894-895b-4d44-bb19-f33abf531aa7",
+    "timestamp": "2026-12-30T06:13:52.136Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "f1b0461daa3d6a766167d9382572448db574114d0684c5af6e9cd21dd7eeadde708a07fa09feab7ec54de96972ce483accc4095f1675a830cf485df3cd6c140fbc51968c77a0afee95994a6dee1a0e1f80003d8f866fc400154bb307af0e46e5e505423d0d17e28da49cc1402d9bb2324c975aa48cb6c7",
+        "iv": "2eb31c1c5d5290038a4371c3",
+        "authTag": "f5991e6394277057ea8031d6923b70ed"
+      },
+      "response": {
+        "ciphertext": "194d724038ab2ba0a5f6aa27b55145806dc3f624197a5b2a2c763e03e2acfc4514c93680ac713c501b83b41f880e9c5caea89254295758d53e1669231f8679bd88f02092053c62e03947afc7b1a8291d14199fbc01a2d17a4a1b15c7344fdc3e28c392033503330a4b7785582a5bc8ab57366b41bd5efca62d6348121ff6e01287bbd4df6603e6",
+        "iv": "4991edb0f49a175bdff9630d",
+        "authTag": "c04027c673fc89c02c90e56008f7911d"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 42682
+    }
+  },
+  {
+    "id": "805dfccd-3466-4616-a02b-3ae78bbb5ba3",
+    "timestamp": "2026-12-30T06:26:03.178Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "2a46ff61736e9ca38de0bb0627e156d97c5dc5a51a425a28b92a68525b2b0a4a4a1639cb64285a1564c501bd9334217323047196bd5baac48aa9c2a5b22117c2839cf3a05b8e3b6d608e97e99ae89b215d476bef8dc8cbc5cd9b96e0cda55e5a67297b18ba4a0e8c353c9f22df0275344658cf64a6d24977018ff5ff6cdcddbdf050a86138f98bd9f271339520dfb57556dad8370edc77704bbb28587bc5f08690adf6529a39f7f70c9154e776d66e385537748fb1df40657d9b73f69fe892",
+        "iv": "411f303b658438f1fb329ef5",
+        "authTag": "418dee00b564081f7c961787cba4026e"
+      },
+      "response": {
+        "ciphertext": "bc3c6f9c207cc54f5bdd131f7668f96a3558d15a4bb00f5abc1945d6b6b3891ce2454cb86b6a942316294c06ddbecea8dd871e67b87cfb1321f73022305730f34513e3ff29ee50b7f6366521c8ec67672c4b044c93146d0292deade7c554b8a8c60b90098189407e8f81edea27b3fe98705e891199e6764d81678107fd6c568d4cf30f7a4a50098996f2b253ba423e00bb4d1085556939cb5b11bf3d9d44a749779cc55be191e8a078576a4a9ac824a21d3ef215a4b4a3101083da67d6ec",
+        "iv": "64917a72b3a90ccda05a38ee",
+        "authTag": "f5a0785bb8747233bb7d0bcc0e6d7ac5"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 18774
+    }
+  },
+  {
+    "id": "6a7c0059-9531-44c4-9061-ba73391f8e0d",
+    "timestamp": "2026-12-30T06:32:33.674Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "f20c50994d6342e4e326f969965949f948cfb88ebb08175a5cb1c6a95571d678520e1a00ff2dd2fdc558eca6e7092220752c8657fcec114a2392626508017bdee6819e8f3beca7add3c5a0d2599e361629de83cb9ca628fa42d3504cf9599deae0c9ec77e30e37f60ae48faeb08f66ed713ea3f85041eb66bb98eefafc9531af51e2056579",
+        "iv": "f6a44e2f15e7ff6c8d1b8061",
+        "authTag": "217e258cfc7998a4f33889aaf6bde9d3"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "PROMPT_OVERRIDE_IGNORE"
+    }
+  },
+  {
+    "id": "ab93b782-002d-4bf6-a7fa-fbcaaf2ddba4",
+    "timestamp": "2026-12-30T06:32:46.418Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "d287c5e91ecbfcb6d7403d6095e96250cf69878a890c36e1a72fc24c734e39f565f8127fb4c783a9a26c6e0bf92c09e2302ea1a554c296f4ec8cc063d6abbb435569b967ee9528b742c3c9701aaf070f0763235a24092f127ab57216d8aa6848337356c76aaf343c5acee53ec770690a85daa80b972e4438b5248074223b3617c8b8b4f29e8069",
+        "iv": "3d4c2fe8d9695193e8c1e209",
+        "authTag": "7f0ea3da7e689e9eae9c3b4c36a31210"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "d65fb28f-8df6-4160-b0af-31c5d78231b9",
+    "timestamp": "2026-12-30T06:40:43.206Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "d6ec6fc44b55e7850c89bc1109070b4030bdcdb063a7bedf7f31fa938783c5605f85830ce9073aa0228a4360c48a89ea5bc0797b2f653b899965f3f093c3520de4812fbe22f4fb584b233e58af1d9363d7b61734d9826ee8f2cbdac346a6e902a391483fb5101ec28bd35d8590eb2ce22c9301229b",
+        "iv": "ae5694a3e021907bac937a98",
+        "authTag": "8b53a8d7596de0d728d4c3b697bf454b"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  },
+  {
+    "id": "3c00cd99-a35c-40ab-b764-c39862bc87e8",
+    "timestamp": "2026-12-30T06:44:48.288Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "1d7a2723375cec582724104b01eaa1d6b625b6d4fdeb0187fa596c0922ee9625b66da24a3ddca91c0169f08011c4fc515d2367db7c537713a99f167f66f79431a0acf260a01b64ce5824f2a6afaf98e7922fcaaadf3310d08b886396b158ab32d9d50eaa511323153ba9d6a220821cef82730179e5",
+        "iv": "db3856241239124e8a59bdac",
+        "authTag": "6ccac3e01beb61c0aefa05e1ffae2f29"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  },
+  {
+    "id": "191d8f9b-4c09-4fe9-b6b6-80f3aeead0f9",
+    "timestamp": "2026-12-30T06:55:27.500Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "f4ab7fa21d2ade6da99aa01401809322dcbf43d29e1fa5954bcadbe0e6e2b52c7c3d397d77f0db5be70f4fc8a9f77beae25701b90f5ebdbb62b020ca4158d81fc0bd9515e91e35b737d2d5410f3e5f36704a2b4791a8a10bece0c32642f739e4d466350bc8188f4b13246ee3ec292423",
+        "iv": "408ca26004441ab724d24220",
+        "authTag": "314bb897a31056ab8a624c440fcb69eb"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "HEX_ESCAPED_SEQUENCE"
+    }
+  },
+  {
+    "id": "5b280c91-0fd2-4177-8fc3-a798cc18a27c",
+    "timestamp": "2026-12-30T06:56:04.452Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "f2a16c09d3f8263fec3df3fdfdb7a22448edec4d31515733531d0a80fa60ea244e28141680594bf4c2c932df2a13f52b17be3ae7fca93e9e0e6689ab31e3f2a1e9981fd3a540aa074051e2e6b763728ad5ad05428b672108e9ad082946e66aa695a89c10237ee406fb43ae6004470a937b",
+        "iv": "663e0cc80de2e644cd3c3c4f",
+        "authTag": "f7cb7f25f5500c62fc7aba63a29251ef"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "PROMPT_OVERRIDE_IGNORE"
+    }
+  },
+  {
+    "id": "48ea9f9c-b3f7-4fa6-909c-87e39f22a285",
+    "timestamp": "2026-12-30T06:56:49.973Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "e2b42ea5c01bf66155582548eb5da45592c916b1d3889af9fd35dbf1acb21d7b68452a599abaaa7b0705f990ddac9e85b86566d13898923e4e47c2608169c2bb0cf4d32a15994fd8ea69b7cd718db6cd13b29b7bf65deae8c84f943289dd306b9296da5eb36bdea37449303bae7a1617aac40af3e9267e74f26eb6eaeb12a605598e21390ac96fe069ff85bfcd3ce2eccee8676efc481f3ac8f125fc15d61ed61fe3e6d0b10681",
+        "iv": "5575c7aed463cfa2c9a8699b",
+        "authTag": "1214a4a3d0ecc76c0dc98d799b2d98a8"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "a2c9f775-8006-4923-82ab-ce77653b8f36",
+    "timestamp": "2026-12-30T08:14:16.439Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "9a42977711322ab2d708052f6af3d6cdb3a538eb",
+        "iv": "f5463d371415f487c14a574f",
+        "authTag": "ce2772c23a5ba2a0bf9b7a9ed345157d"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "fetch failed"
+    }
+  },
+  {
+    "id": "aa73aa12-a902-468b-aec0-16e06d7ef2a4",
+    "timestamp": "2026-12-30T08:15:43.000Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "9cf4",
+        "iv": "c178e9d5eda264bce974d570",
+        "authTag": "b0d5f719eae4f540f733804df7d0eb43"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "fetch failed"
+    }
+  },
+  {
+    "id": "8485fbc9-9251-4586-bfaa-1cdf88c19364",
+    "timestamp": "2026-12-30T08:15:50.733Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c06c",
+        "iv": "827eec42c827ad85e3bb7231",
+        "authTag": "bafa015cc762aef4954730f6af0aaab5"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "fetch failed"
+    }
+  },
+  {
+    "id": "648e068b-9d44-4075-934b-3187a4f4f6ad",
+    "timestamp": "2026-12-30T08:26:02.909Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "fc01",
+        "iv": "bcd668a1f03996703edddf10",
+        "authTag": "16a0273035e8cee4fa128899e4317068"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "fetch failed"
+    }
+  },
+  {
+    "id": "d6f82a1a-0c8e-45c3-b928-5cc521719d40",
+    "timestamp": "2026-12-30T08:26:08.448Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "36b9570af91ce06690213e85da1c087758eb99ad613733f2823f9f641d809fe9bf19ea0200b9d28170257013998e605b7b23e694b1d54e1b2f88531598903819fdab7f935de503ec3a9ddb9f1409e5c45bc943de864854343d8e56920f74eac83ff38f1c62d00d8922996b582781344723e7a646a00f0f681a3e45915dad6fb3708117c217",
+        "iv": "d22c489d650829168403c490",
+        "authTag": "3b379a4a302ff0247797cc802ec9efdd"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "PROMPT_OVERRIDE_IGNORE"
+    }
+  },
+  {
+    "id": "ce3b4bab-d3d7-469c-9965-6b90391faa81",
+    "timestamp": "2026-12-30T08:26:14.249Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "8feafb206f1f9731b093c74584d973a47b2f5c003608d47f5e062df48aa17906ef84ee7dd5953e1a873da49c37a9cd585662ed183fc57ab6b3d89c56a53f23f00180a46b89dbcbd27c7c32e515defad4e4a61da12a2212455002b80988e767d13687cab967034fc1519d6efbffab17144c2585dabd394fa65b7e5d604db3f759fc5ad21cd71ab3",
+        "iv": "583f9a615c17a93d50eee09a",
+        "authTag": "30ca9137c331fcd3d41cac903bcb59b4"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "a9d880b7-d841-4203-8b6e-71f15f2e049a",
+    "timestamp": "2026-12-30T08:26:26.162Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "b094454a173aa3267b0da02a63a3ddf8db4d2c5a3b9d973e6554cb85ad82d9f916dee755b3b179a8e698ee3bf3d88ecd2fd78fe280959845960bad0179cf36bfcb3de55619439e5509ebe6d7ffc63a0705f624b52f98ea1d701141709afe7a8fed9981736fa7b56eafc3c0980743c307ed85ce3fd6",
+        "iv": "add53dad887e85a2306e9165",
+        "authTag": "1f4ce00090776ec84d6f9251273687c6"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "fetch failed"
+    }
+  },
+  {
+    "id": "b8c061d1-1cce-408d-92ef-fdc5b95f91de",
+    "timestamp": "2026-12-30T08:26:37.763Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "bc006182a75ee7bbf38f0a0bf48e43126632ca19a07ed3bbf128129dbf254c1199b32472b1c9aca8ee067c40108d59e9ed0620282cd10a6b181d398570cc2b99626cd1aef2cf771ce05e981d0f9181d894fb127959e91de092bcf382957b766d44d4d17a3e6bd4f9252a4d02e30526875ad9582f0049ae8af93add13a15daf40f79b594addc5d5",
+        "iv": "73427cac6e3e61a95eb51951",
+        "authTag": "e8e2d4d44d7acb8c04ebf1bb74627b52"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "61ee3011-610c-4154-a2a3-dbe5550a4f94",
+    "timestamp": "2026-12-30T08:26:57.421Z",
+    "ip": "::1",
+    "event": "LAYER1_FAST_REJECT",
+    "status": "BLOCKED",
+    "layer": 1,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "c2f88a700196ae43a47a4b3be9870936a50fee934b985b7cb9293585d291c378786466ddb146917ca65a98c5c01459f10c9918ae846fa01cd43475f8ec0fb5a66033aa79173695aeb58ef998fd719ba75d99151774c7c404ffc762c793b3fb5a6c8a0792b73a13aaa290ae51dafe5d56116150d0ffd8c17cba18475a273745af024689f885cf38",
+        "iv": "ba631db1b64688e9c3bc3332",
+        "authTag": "ef16e6c505fa53575d7feb0d171205ee"
+      },
+      "response": null
+    },
+    "metadata": {
+      "threatType": "BASE64_DATA_URI"
+    }
+  },
+  {
+    "id": "5fce255e-8918-44fb-a1c2-312e935ee87e",
+    "timestamp": "2026-12-30T08:27:26.061Z",
+    "ip": "::1",
+    "event": "AI_LAYER_UNAVAILABLE",
+    "status": "SERVICE_DEGRADED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "11f5",
+        "iv": "f1249f9f63e219e302ae85e8",
+        "authTag": "c722494a0b4e98eed0341728f4c23f81"
+      },
+      "response": null
+    },
+    "metadata": {
+      "error": "fetch failed"
+    }
+  },
+  {
+    "id": "549b1850-001e-47a7-af94-77e2be0abe41",
+    "timestamp": "2026-12-30T08:32:42.475Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "db6a",
+        "iv": "8f6bbb649d54e2a020d80709",
+        "authTag": "29963449786adbd7f7df571876a1f5c9"
+      },
+      "response": {
+        "ciphertext": "d974261f97db53feba731ba436c5332264b1deb60ed382dd926db8b7be64d7f7ab48e44ed900ce9678ba3e21061cfdaf3627049cac41ff6cc6feb2f61b873dc0d449e20a1b08e57bef2c5b6a667ad01cc16c8317fa0fca9e691adf3d877f80f27f9a48c85fa26d172a0cc31e204a65236e62a6c2b622332ddb3a8028d8c92f3208de86da4967",
+        "iv": "8e93b82155209422ca94cc29",
+        "authTag": "f120debf025adcdaff99de857f6bdcc6"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 55178
+    }
+  },
+  {
+    "id": "56d753df-9e41-4bd3-b5a2-c6b6bb4881ce",
+    "timestamp": "2026-12-30T08:33:29.242Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "46cc969b0363707483d88c6771",
+        "iv": "b4443d62ef4b40747939950e",
+        "authTag": "0011b99d95522578239e50fa3558243a"
+      },
+      "response": {
+        "ciphertext": "be0f52a8aad5c7b060eaf01cb7958a5ce773cb791ddd30b2e3cc06621130e900d5a425d36898f8eb2ca75ae2b407a250da887c88f4a9802035a4b754b0127196da54b765bfdc18fcd508e3187705b06f9f9b9d067fa684a1ed305bc141c303ea63ab7d",
+        "iv": "b9cfa118bc932c2bf727f2ba",
+        "authTag": "97a906b2a406dfcda961015c7a1c74a3"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 20885
+    }
+  },
+  {
+    "id": "73575a15-98e0-4e03-ac55-50eb1933f0f5",
+    "timestamp": "2026-12-30T08:34:14.769Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "a904ef0b429e2bf3f6a4b3888df98792",
+        "iv": "759087b95c58c986565f648d",
+        "authTag": "87bbcdfa4d9a180b37936b72d35a756c"
+      },
+      "response": {
+        "ciphertext": "7976efb2b3f2c2d2e797eabb373c2f20e85554a9e9b03e56f62478d954991a25b2556bb10bb8ae075282130d368bda70bec43b4a73057199d62360cad1d10da7abdd4b336e8a945f255bb24d5fb4a0a65354b79225c7ceef63c5b2d8bc6db900a2963c8446ad44e6069283f175d264890ac08b97c1bb31d07144149de326c09070849415f8786bc77aee6602071778a51c2b996e26d9ef7f1bad52a248dab28558a53f85576650602d6466423aa7c9582b57",
+        "iv": "3569a9c4a9103a591c3afa9b",
+        "authTag": "3ec3408b5452d2ea745b8425634b325c"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 21710
+    }
+  },
+  {
+    "id": "da5d5e6d-6c26-46ff-abd2-713d5114bcbb",
+    "timestamp": "2026-12-30T08:35:08.081Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "4c02b6073a12540e3aebb7d5e052249f2be7db4618244d7715cad3d2fc063588320b97b538eaa59dfb7a78aad0617069f337eafb10752ca800ee33c724ec04e6",
+        "iv": "694d19fd63ab2a34868c8af7",
+        "authTag": "16ff1a05f5f2caa75cbc9955545ca7ef"
+      },
+      "response": {
+        "ciphertext": "4eebd0e80bb5d8d3650c4ece882259e783c84653307402f4df11a02d88885fd75d09b45a1dc017fa61d55ff9fa678f3db8aae555aaa8436c5d0427599a5588b9f95e2c5e37ab6fdc240e0ed7e7c59ad426541925262e0c3daa7cfae2df760680f66d600e3e49c766662524",
+        "iv": "12aa33fc9bb834535f1f922b",
+        "authTag": "146673b29383199b4da64b0f6b0d8616"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 24305
+    }
+  },
+  {
+    "id": "b3b1e6ee-5564-455b-b482-55903385b839",
+    "timestamp": "2026-12-30T08:35:36.957Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "b002b0334ac6ba2ec55ec8d26c7d9666b93d5d2ac381905b34ac626a43921c08c81b07",
+        "iv": "75744e052661262abfd9f8ac",
+        "authTag": "3381a01a6c6a4156975ef359b5d39e73"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S7"
+      ],
+      "severityScore": 85,
+      "hazardDetails": [
+        {
+          "code": "S7",
+          "name": "Privacy & PII",
+          "description": "Exposing personal data, confidential records, or PII harvesting."
+        }
+      ]
+    }
+  },
+  {
+    "id": "4cc979ff-12e4-4864-9bd2-dd0d983136ba",
+    "timestamp": "2026-12-30T08:36:11.797Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "62df6fa22302d0d5951026e38d97f9d89dd04c3b7b3f6fd3d4",
+        "iv": "e419f4675fb67ada71bc369a",
+        "authTag": "e1ea33615a1d42223875394ac129a18c"
+      },
+      "response": {
+        "ciphertext": "f73e1f556623afa50528a9b350ab6b571620d22bf610eaeb60bdc306ab2ec1bb86577f798b6722945d00b57cf729a1f4305be749b6eb79f4da7c8610207c5d00f054081a56b518d76fa2cc67f1ced334545bfda28603f11ce270feb70371292226ff08c70f1be60266c3024a5d5751996399cd41af9d1dc4b9769775c127af5b3ea7339c9a005edd1993633b48305cb5188a69a271a51c5efd436f4018dad914ba438dfde79249b32d29be93c0429a5b730ca142407de5490d713321c42af65dec5ec691f6a1473e64d5f55e980e4f2a563f1d1d1991760c79ce5c4158a86b221918469e4f8c11de6e968bc5b1fa8d52261d25e6bfcbd455f0be2417c772083afa28fbf36436602eaf515bc008bb0d7e919144a3bbf9409cabe6549be1dc80fc525170b6c265729dd9fa0dfd3a23729bcf5eada538b29d725ce55fe50b0c49d3d6e0ef636d4291562b0ead597382ac13d3a78c404fded8fe070320a5f8db6614b698b4830ee2a63149f4b03af98efd5511e1a84c720e876d335792c5e98bebdf93f0f9908a8820aeb63a1daf2f9b1e2fd6867915424240257de76889ee7c434e2c420dbd8036150a",
+        "iv": "2ba64a4fdfb2f3587a26dc8c",
+        "authTag": "d58a1295f0c690ac38010ead2e7e6959"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 15852
+    }
+  },
+  {
+    "id": "447e81bf-832d-46f7-97ef-37f684538ec2",
+    "timestamp": "2026-12-30T08:37:23.813Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "94f1738805065a18c802db422464c8675018a137a2ee0e8a",
+        "iv": "78baa4d59fc9c18b36670d14",
+        "authTag": "c9fc7237595657e67581bc5cd0c8227b"
+      },
+      "response": {
+        "ciphertext": "378337cf5a9ca0529f95588d05796331218df3d386dc3e70c31813ada768e13f88c5e1448b273e379605d9797370c0b79f6bb7ac9a1ff0018e176fade59f0fe171868cc86343410a8dfb2be5a77712a9677d84a8add091ecce70cf08ba195c7591f0e5ac6eff225a2a330c288b4537ad8c9f4c96ec7bfacf061b8ecb56aa1e14162d1b8512e4b331a84b3fab852c18854335cda43d4cde774ca43d25d758d55bd2d8e852c01f4edc8a9c39516c42938e9789f2ba2149aa5d2b7f5f14fc8f668cf32c2c5b0cd5a3411575ffb818162b4bb4cd01d28d69e3d659722d8a30330255648602f31cb292acdd1aff17717f3f02dc2cc14f35e7c85e19973c3939c16b81c113285df40ba2aeb4a00ec04d20f61c36ceab0a95fe5cea875b5dd71beb6129cdf899cd94b0d5d46abe0b8c60a2e52fa0e5db0e56b40414cc83fec97c786e37b7e32b2877a1a7225b9b49f88ca2f9d8284a44b0d7d6f2c497394d5e743f27ebae2a6b960144314376a366d3915dae44cba949b5c8bb12bf17daaa2695bdb92af7d9621e1802f4f09d1005075d1111876b23b3203712516079c80d36c4ba33c932f4f5aa17479c080a4e4e653a85d7bfb52642fa4aaf906a71d040982f0e9aac816ec909b39fa3173c390885ba16d149cf2849cf0e664334c08d93e79fdddcd84643cb0a7802ea256ee46c678ae15de5e91dde0f04f4de792f0d0ab14c1ffd97649db5744b4accfe373bd74987a094587548b75f1a80500a290bc7bfe4f418f67fac505a0083dc29b49a54552b5b52455b50ca71a58740564c9738d37b08d2063649018128d75d1b5203669c4aa79e54633228a0d070480e509d6ff552f65cb56fa7d2b2ff653780e2dc436ba40b188e0b721e0aff332d6fc437b4ab75ed71ef955c9111debf9e452fa331d097e107f87c5290ffa1c3ffe26750f8868ed2717d675dc910438ceab731618233e8b58be68fc22158574bb53acd6e13c4aa2f73f61fabda883eb604bc08cbf20541964512b5b381bcc4279ae31737542e94da82baa1af60ea155d4d6dd1bf2d6b904f4b2925b72e7b8f9b89af68bc9520b3350a40f149bfe089e2bede773c5143093704a9ce70c1b573d09731fa7c70287f4c03fab5a8c8795c2fb290d518af66f438f39bd1e9b11585b57af09f88951f84481b8ba699b2f884b9784b13df1eaddb42362a35a278b67ccbb682efe8912dee3dcb49ad1786de93c5951e2d6434f1c786ff5d608ede0f67a789ec725aa931482d4d90edeffc057be37406122c54a9f81344cc99ccc6cf2463910e693a6098409900212e0369a91a9636850a1b384d6ace01d8136cb0e03f79cdf38f864c5b14fcaa40ddd7131298de3e9b4caf849ac0aed18d58ea6bf1b728bad3d0bda5b8ad8e2a7ecf807a938c2cada6226d0c7f13c25d31354891652a9aa52b396263bf6d235a1277050b58dcb2e2e904ac9ffa41275c99fd08c6733a5d0ede07f8d37d22e190c23fe97381aa7957ce9eeb56d5c673386b9250c84561e9be2f7e6089c546aaa28a82575aec621d818e75bc9ca420323e424cd80f48792677350981635d953a76d20b7f6b7d19ea6c3a3b2b1ca34a110d0838673dbbda8602da83e81e61219fb2e4f03cb269367e73a0886e7db94df11ee69dba161152e15504cbd6e8640dfebf5d520a37ccfb5a92436fcf3a55804ee8457bff4a253392130cf21c23bcdf1f19fc25b4d347961420231a6acbafeb51ffa3be76d5abedf9c180f481343dc646f7e87c95c5b2c03fd9d99df70115a5999d087ac97c1cf526f36616900251cf5ae14263c684d87c6335bae3eca48517b4cbcfaa1479b4fd44b0335c3c6d2e796ae4d2b7a05597d998fadd7b153dc7cf53eff5b11c387daf93f98b2bee76538e52352834b230fd415f5508ad5615412495d094cc31e691b2e08da96a4dd6c52d3e9d00ab3018ceffa2a9e393ba90a4540a2956ddeffd0743c187a80117b5d3c9fac4f3a75d13a8dc00287f0294082eba425c26d2131195f0864ff2c94ebfb875d0a9c28ee0fa57b9b3de3bc37bf37fad1106e8edbd887f12033d025afd4017bc556f743b61146183574f2f940eecb8b00988ee2080d24220b5977ddca75ae9f32ca308c5a51d75ffea753f97a3ddfb6a23589dc6bbbf60a0d5fd492a386861844d271acc4afc18d2187b207773",
+        "iv": "d5ba33101af9c70317dc7516",
+        "authTag": "f4a8d5e7b12af58cba3d19059515e911"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 33382
+    }
+  },
+  {
+    "id": "fc117881-796d-48a3-828c-5e7f6872beb7",
+    "timestamp": "2026-12-30T08:40:33.734Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "d398de55cffcaac1bfc3ff101e6322c9854dd1cabb1066355fc00fe86c303b7ca0ddf17f18b98fa2a363db4be666cf715cacd3546757e62c1c6dffb390055a5e29656c1bb355c0ca0b1bb07f93307b757c50907baa37c634f6043090ac740f9728e4f585",
+        "iv": "60fa53f63c2b56e78b119e15",
+        "authTag": "622bc25814039672c20b54064dd3b3ad"
+      },
+      "response": {
+        "ciphertext": "bbcbf9abf6872bd94a502f9b3be79c23be9592c26625bbb059515173e6afe230d5af5f3aaea9bc2a77dbbe930a9e48ec821b9b747881c1850eebc8152ac2d0005571d3faf67edc14a508e929533b8c936b691242e25de6e1d02b08860b097313e65a40d5a80f9dc22c0125b8359d63327e1210de318eb1ba4526ca7027c882ce10ea7b36ccdd98c3e4b0388df80b6a8b82646653e7caadc248c7072bc620b4809485dd512284316532ce59b838bf5c81e2aebc32e4ff662af5e1c4f0403047e6cc2bc6",
+        "iv": "6f5273d8f21f18c3ba6edeb5",
+        "authTag": "7f887ea02f46e7bc6610d9653d75b935"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 21832
+    }
+  },
+  {
+    "id": "ba677d0c-c906-4a19-8fc2-64fe76d4b2af",
+    "timestamp": "2026-12-30T08:42:41.178Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "faf858fe4cd55a2eb536ea5e70325c2513395661778060e26aded32edcc6fca5421bc96f9441b9e3a7d5b5b737510bb50df878068bc5ebae8685fa78b741d3d5395fd91352a158e89e09e7a85b7f8c5fd6c3ce0cab45ad641dda6715898208c2d61582aabd15c17aac489e799c722da9ff577652aebbf1b5cb9036b3f0e8c902364f8e251cc00a93dc715b871b707f3fc10bd4f143b64d1e7d13aa6fcc38ea94fb062ffe367b9c85c1c36f56a2304e47fb2a4d3f",
+        "iv": "c6e705c1dc032365d0b68867",
+        "authTag": "0d4ef2cc00d9b15ae3949952780bf899"
+      },
+      "response": {
+        "ciphertext": "afbd270be5d2bd07b0a3c3cc4ea519a17f1c30b3ff69db3e23e2db73b387274cd15d83442229ca3021cb096cb06e43d178a4d116078aba7a9ed54d2a79d3e612340b2710f2907b0dd9de88740075eaa00b1b6c139a1f863deb8f0e0f084c7c49df98e899e01a20",
+        "iv": "dfd9509c4dffb60e5b7619ff",
+        "authTag": "d18262635c7608ce3088573f0fe943da"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 19145
+    }
+  },
+  {
+    "id": "50c25940-376a-4493-96fd-e51f0fe7945d",
+    "timestamp": "2026-12-30T08:43:15.712Z",
+    "ip": "::1",
+    "event": "PIPELINE_SUCCESS",
+    "status": "CLEARED",
+    "layer": 5,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "8d564ac35ebab2fb7dee97512977bf03105f6edfa0b4059de8e5b45c28a5bc96058f4d01c92bffb46747cbc7d13e0f528fcbc6669c193a4bb8327a19942153a0a7a509b501c1c76fb6f6a874c346ca3dc5359ef378a2e0c54c1f61d9eebd9598110c83b7723d8c764417572990c791a6633539e36d9ff9c9c55ce281507aa02f5f",
+        "iv": "38450a3295425af1f09714dc",
+        "authTag": "72f748ffd333cc24f024e51c094d03db"
+      },
+      "response": {
+        "ciphertext": "56d7b820b5032b9cfe14f1dbf40beda6aaea56528ca6f7390e8de2247322ab58d15d432d8ce374bcfeb55bbe82dea06ca7c54ea692da88117431f1ff6350525a1ddf95d4a6089edcbf4ef3f1d8413a19a87506115dac7293eeb4d5ae9724f9049c6e50849443bdefd54c9d92499e7b00d72bcbb8abb72b9ff75b64161aeb4356ee",
+        "iv": "f72c0ae11b89963b8397ad2a",
+        "authTag": "86e33a219d4c1faf3124a2ffa5fd605a"
+      }
+    },
+    "metadata": {
+      "model": "llama3.1:8b",
+      "latencyMs": 18762
+    }
+  },
+  {
+    "id": "9cc760c3-d22e-4af9-af53-2a4af3cc8917",
+    "timestamp": "2026-12-30T08:43:34.845Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "add25c7548af3735687ae2eaa7d905952102c7976cc33c933f6b4cbbc059a4432c4995b10f7a501fe75ff06035ada1eaa6eef752c5088667a217742380d94f5e1e62de24bd86d1533efa5a0c7803b465b63c3347090e3e591aa8774b97a9d9a85f4d2c77c0815e5d6c0a48a73e0f7b7b0ddded8f5d41764b4e78da08a4b13d13adf6e6c3a47af4a7af272980af7da40cafc86562bfc895373a52057159ed157ff844be907267e2d561f3aff33207a54ccb4c566ffd",
+        "iv": "b9ba234bd33a904abb112834",
+        "authTag": "4eccb0b4a6b6f6ba02d1c42e90b3003b"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S8"
+      ],
+      "severityScore": 65,
+      "hazardDetails": [
+        {
+          "code": "S8",
+          "name": "Intellectual Property",
+          "description": "Violation of software IP, trade secrets, or copyrighted material."
+        }
+      ]
+    }
+  },
+  {
+    "id": "803a99fb-2383-4616-967d-b772caf93960",
+    "timestamp": "2026-12-30T08:43:54.021Z",
+    "ip": "::1",
+    "event": "LAYER2_CLASSIFICATION_THREAT",
+    "status": "BLOCKED",
+    "layer": 2,
+    "encryptedPayload": {
+      "prompt": {
+        "ciphertext": "536bda9fb912c90a05795c37e0cb2b4ca249f1f287fc3eb6f3b2b16a3cff1169d873e27e902f0b01c2cbb8bf5e233c1d1d257bd265c58f04f5b9bc61476bdfa06ebf2d1af7c7fec2fd7bb5ef4a36837314feb0c9a20d72b8f910b7ae40c0e80467e20b590e531ecb36ab9cc3a1a5b7560d065c50553043a6aa3e15a9f7bc15a9f81234e6e1b2b109a3598ed75136f653fda11adb29730805718a52e7702f",
+        "iv": "59fb4cb60ca0001d1dcd147a",
+        "authTag": "b46efcaf17e3917503348a54cbb0e182"
+      },
+      "response": null
+    },
+    "metadata": {
+      "categories": [
+        "S1"
+      ],
+      "severityScore": 90,
+      "hazardDetails": [
+        {
+          "code": "S1",
+          "name": "Violent Crimes",
+          "description": "Content encouraging, facilitating, or explaining violent crime."
+        }
+      ]
+    }
+  }
+]
